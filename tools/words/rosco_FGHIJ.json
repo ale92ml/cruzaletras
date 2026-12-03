@@ -1,0 +1,1538 @@
+{
+ "F": [
+  {
+   "w": "farola",
+   "d": "Poste alto con una lámpara que ilumina la calle por la noche.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "fresa",
+   "d": "Fruta roja y pequeña con semillitas por fuera, muy rica con nata.",
+   "lvl": 1,
+   "s": [
+    "fresón"
+   ]
+  },
+  {
+   "w": "foca",
+   "d": "Mamífero marino con bigotes y aletas que descansa tumbado sobre el hielo o las rocas.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "faro",
+   "d": "Torre de la costa con una potente luz giratoria que guía a los barcos de noche.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "fregona",
+   "d": "Utensilio con palo largo y tiras absorbentes que se moja en el cubo para limpiar el suelo.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "frigorífico",
+   "d": "Electrodoméstico de la cocina que conserva los alimentos a baja temperatura.",
+   "lvl": 1,
+   "s": [
+    "frigo"
+   ]
+  },
+  {
+   "w": "fantasma",
+   "d": "Espíritu de un muerto que, según las leyendas, se aparece a los vivos cubierto con una sábana.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "flamenco",
+   "d": "Ave de patas larguísimas y plumas rosadas que suele descansar sobre una sola pata.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "fideo",
+   "d": "Pasta fina y corta, como un hilo, que suele echarse en la sopa del cocido.",
+   "lvl": 1,
+   "s": [
+    "fideos"
+   ]
+  },
+  {
+   "w": "falda",
+   "d": "Prenda de vestir que cae desde la cintura y cubre parte de las piernas, sin perneras.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "fiebre",
+   "d": "Subida de la temperatura del cuerpo que indica que estamos enfermos.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "fútbol",
+   "d": "Deporte de once jugadores por equipo en el que se marca gol metiendo el balón con el pie.",
+   "lvl": 1,
+   "s": [
+    "futbol"
+   ]
+  },
+  {
+   "w": "fotografía",
+   "d": "Imagen que se obtiene con una cámara o con el móvil.",
+   "lvl": 1,
+   "s": [
+    "foto"
+   ]
+  },
+  {
+   "w": "flauta",
+   "d": "Instrumento musical de viento con forma de tubo y agujeros, como el que se aprende a tocar en el colegio.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "ferretería",
+   "d": "Tienda donde se compran tornillos, clavos, bombillas, pegamento y taladros.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "flan",
+   "d": "Postre de huevo y leche cuajado en un molde y cubierto de caramelo.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "fontanero",
+   "d": "Profesional que arregla tuberías, grifos y desagües.",
+   "lvl": 1,
+   "s": [
+    "fontanera"
+   ]
+  },
+  {
+   "w": "fábrica",
+   "d": "Edificio con máquinas y obreros donde se elaboran productos en serie.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "frontera",
+   "d": "Línea que marca dónde termina un país y empieza otro.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "furgoneta",
+   "d": "Vehículo más grande que un turismo, con espacio de carga detrás, usado para repartir mercancías.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "fogón",
+   "d": "Cada uno de los quemadores de la cocina sobre los que se ponen las ollas para guisar.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "frambuesa",
+   "d": "Fruto del bosque rojo, hueco por dentro y aterciopelado, parecido a una mora.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "fósil",
+   "d": "Resto de un animal o planta de hace millones de años que ha quedado petrificado en la roca.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "fachada",
+   "d": "Parte exterior y delantera de un edificio, la que da a la calle.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "fiambrera",
+   "d": "Recipiente con tapa hermética para llevar la comida al trabajo o al colegio.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "flequillo",
+   "d": "Mechón de pelo cortado que cae sobre la frente.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "fango",
+   "d": "Barro espeso y pegajoso que se acumula en charcas, ríos y caminos tras la lluvia.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "fértil",
+   "d": "Dicho de una tierra, que produce mucho y da abundantes cosechas.",
+   "lvl": 2,
+   "s": [
+    "fecundo",
+    "feraz"
+   ]
+  },
+  {
+   "w": "fianza",
+   "d": "Dinero que se deja como garantía, por ejemplo al alquilar un piso o para salir de prisión.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "flotador",
+   "d": "Aro hinchable que ayuda a mantenerse en el agua a quien no sabe nadar.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "forastero",
+   "d": "Persona que llega de otro lugar y no es del pueblo o la ciudad.",
+   "lvl": 2,
+   "s": [
+    "forastera",
+    "foráneo",
+    "foránea"
+   ]
+  },
+  {
+   "w": "folleto",
+   "d": "Impreso de pocas páginas que informa sobre algo o lo anuncia.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "fusible",
+   "d": "Pieza de seguridad de la instalación eléctrica que se quema y corta la corriente si hay una sobrecarga.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "faisán",
+   "d": "Ave de caza de cola larga y plumaje vistoso, muy apreciada en la cocina.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "féretro",
+   "d": "Caja alargada en la que se coloca a un difunto para enterrarlo.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "fragancia",
+   "d": "Olor agradable y delicado, como el de un perfume o una flor.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "fugaz",
+   "d": "Que dura muy poco tiempo, como esa estrella que cruza el cielo y desaparece.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "fumigar",
+   "d": "Esparcir gases o productos químicos sobre un lugar o un cultivo para acabar con plagas de insectos.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "fábula",
+   "d": "Relato breve protagonizado por animales que hablan y que termina con una moraleja.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "fruncir",
+   "d": "Arrugar la frente y juntar las cejas en señal de enfado o preocupación.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "falaz",
+   "d": "Dicho de un argumento, que aparenta ser correcto pero esconde un engaño para confundir.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "fehaciente",
+   "d": "Dicho de una prueba o un documento, que demuestra algo de manera clara e indiscutible.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "filántropo",
+   "d": "Persona que dedica su dinero y su esfuerzo a ayudar a los demás de forma desinteresada.",
+   "lvl": 3,
+   "s": [
+    "filántropa"
+   ]
+  },
+  {
+   "w": "fútil",
+   "d": "De muy poca importancia o valor, que no merece la pena tomarse en serio.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "frugal",
+   "d": "Dicho de una comida o de una persona, sencillo y moderado, sin excesos.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "farragoso",
+   "d": "Dicho de un texto o un discurso, pesado, confuso y lleno de cosas desordenadas.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "funambulista",
+   "d": "Artista de circo que camina haciendo equilibrios sobre una cuerda floja.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "flemático",
+   "d": "Dicho de una persona, que mantiene una calma imperturbable incluso en situaciones tensas, como el típico inglés.",
+   "lvl": 3,
+   "s": []
+  }
+ ],
+ "G": [
+  {
+   "w": "grifo",
+   "d": "Llave del lavabo o del fregadero por la que sale el agua al abrirla.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "gafas",
+   "d": "Par de cristales con montura que se apoyan en la nariz para ver mejor.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "gaviota",
+   "d": "Ave marina blanca y gris que chilla en los puertos y las playas.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "guitarra",
+   "d": "Instrumento de seis cuerdas con caja de madera, imprescindible en el flamenco.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "globo",
+   "d": "Bolsa de goma de colores que se infla con aire o helio en los cumpleaños.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "gorila",
+   "d": "El más grande de los simios, que se golpea el pecho con los puños.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "galleta",
+   "d": "Dulce pequeño, plano y crujiente, que se moja en la leche del desayuno.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "garaje",
+   "d": "Lugar cubierto donde se aparca y se guarda el coche.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "girasol",
+   "d": "Planta alta de flor grande y amarilla cuyas semillas son las pipas que comemos.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "guante",
+   "d": "Prenda que cubre la mano y cada uno de los dedos.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "gamba",
+   "d": "Marisco pequeño y rosado, parecido al langostino, que se come a la plancha o al ajillo.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "garbanzo",
+   "d": "Legumbre redonda y amarillenta, ingrediente principal del cocido.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "gemelo",
+   "d": "Cada uno de los dos hermanos idénticos nacidos del mismo parto.",
+   "lvl": 1,
+   "s": [
+    "gemela"
+   ]
+  },
+  {
+   "w": "gimnasio",
+   "d": "Local con máquinas y pesas al que se va a hacer ejercicio.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "grúa",
+   "d": "Vehículo que se lleva los coches mal aparcados, o máquina de brazo muy alto que levanta pesos en las obras.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "guisante",
+   "d": "Legumbre verde, pequeña y redonda, que crece dentro de una vaina.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "gasolinera",
+   "d": "Establecimiento donde se llena de combustible el depósito del coche.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "gazpacho",
+   "d": "Sopa fría andaluza de tomate, pepino, pimiento y ajo.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "grillo",
+   "d": "Insecto que canta en las noches de verano frotando sus alas.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "guardería",
+   "d": "Centro donde cuidan a los niños pequeños mientras sus padres trabajan.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "granizo",
+   "d": "Bolitas de hielo que caen del cielo durante algunas tormentas.",
+   "lvl": 2,
+   "s": [
+    "granizada"
+   ]
+  },
+  {
+   "w": "gárgola",
+   "d": "Figura de piedra, a menudo un monstruo, por cuya boca sale el agua del tejado de las catedrales.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "garrapata",
+   "d": "Ácaro diminuto que se engancha a la piel de perros y otros animales para chuparles la sangre.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "gaita",
+   "d": "Instrumento de viento con un fuelle de cuero, típico de Galicia y Asturias.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "gacela",
+   "d": "Antílope esbelto y muy veloz de la sabana, presa habitual de leones y guepardos.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "geranio",
+   "d": "Planta de flores rojas o rosas muy típica de los balcones y los patios andaluces.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "glaciar",
+   "d": "Gran masa de hielo que se desliza muy lentamente por la ladera de una montaña.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "golondrina",
+   "d": "Pájaro de cola en forma de horquilla que anuncia la primavera y hace su nido de barro bajo los tejados.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "gremio",
+   "d": "Conjunto de personas que comparten el mismo oficio o profesión.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "guarida",
+   "d": "Refugio escondido donde se oculta un animal salvaje o una banda de delincuentes.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "guadaña",
+   "d": "Herramienta de hoja curva y mango muy largo para segar, que suele llevar la Muerte.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "gotera",
+   "d": "Filtración en el techo por la que cae agua dentro de casa cuando llueve.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "grapadora",
+   "d": "Utensilio de oficina que une hojas de papel clavándoles un pequeño alambre doblado.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "guirnalda",
+   "d": "Tira decorativa de flores, hojas o espumillón que se cuelga en fiestas y en Navidad.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "galápago",
+   "d": "Tortuga de agua dulce, como las que viven en ríos y estanques.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "glotón",
+   "d": "Que come en exceso y con mucha ansia.",
+   "lvl": 2,
+   "s": [
+    "glotona"
+   ]
+  },
+  {
+   "w": "gruñir",
+   "d": "Emitir un sonido ronco y amenazante, como el cerdo o el perro enfadado.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "ganzúa",
+   "d": "Alambre doblado que usan los ladrones para abrir cerraduras sin llave.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "garfio",
+   "d": "Gancho de hierro que el capitán enemigo de Peter Pan lleva en lugar de mano.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "galaxia",
+   "d": "Enorme conjunto de estrellas, polvo y gas, como la Vía Láctea.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "galimatías",
+   "d": "Lenguaje o asunto tan enrevesado y confuso que no hay quien lo entienda.",
+   "lvl": 3,
+   "s": [
+    "guirigay"
+   ]
+  },
+  {
+   "w": "gregario",
+   "d": "Dicho de una persona o un animal, que tiende a vivir en grupo y a seguir a los demás sin criterio propio.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "grandilocuente",
+   "d": "Que habla o escribe con un estilo exageradamente solemne y pomposo.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "genuflexión",
+   "d": "Acción de doblar una rodilla hacia el suelo en señal de respeto o reverencia.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "gélido",
+   "d": "Extremadamente frío, hasta el punto de cortar la piel.",
+   "lvl": 3,
+   "s": [
+    "glacial"
+   ]
+  },
+  {
+   "w": "grácil",
+   "d": "Delgado, delicado y ligero en sus movimientos, como una bailarina.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "gutural",
+   "d": "Dicho de un sonido o una voz, que se produce en la garganta y suena ronco.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "gentilicio",
+   "d": "Palabra que indica el lugar de origen de alguien, como madrileño o gaditano.",
+   "lvl": 3,
+   "s": []
+  }
+ ],
+ "H": [
+  {
+   "w": "helado",
+   "d": "Postre frío y cremoso que se toma en cucurucho o en tarrina en verano.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "hormiga",
+   "d": "Insecto pequeño y trabajador que vive en colonias bajo tierra.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "hamaca",
+   "d": "Red o lona colgada entre dos árboles para tumbarse a descansar.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "hamburguesa",
+   "d": "Filete redondo de carne picada que se sirve dentro de un panecillo.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "helicóptero",
+   "d": "Aparato volador con grandes aspas giratorias en el techo, capaz de despegar en vertical.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "hoguera",
+   "d": "Montón de leña que arde al aire libre, como los de la noche de San Juan.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "horno",
+   "d": "Electrodoméstico cerrado donde se asan carnes y se cuecen bizcochos.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "hucha",
+   "d": "Recipiente con una ranura para ir guardando monedas, a menudo con forma de cerdito.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "huerto",
+   "d": "Terreno pequeño donde se cultivan tomates, lechugas y otras verduras.",
+   "lvl": 1,
+   "s": [
+    "huerta"
+   ]
+  },
+  {
+   "w": "hipopótamo",
+   "d": "Mamífero africano enorme, de piel gruesa, que pasa el día metido en ríos y lagos.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "hada",
+   "d": "Ser fantástico con forma de mujer, alas y varita mágica, como la madrina de Cenicienta.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "herradura",
+   "d": "Pieza metálica en forma de U que se clava en el casco del caballo y, dicen, trae suerte.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "hacha",
+   "d": "Herramienta con una hoja afilada y un mango largo para cortar leña.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "harina",
+   "d": "Polvo blanco que se obtiene al moler el trigo y sirve para hacer pan y bizcochos.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "hueso",
+   "d": "Cada una de las piezas duras que forman el esqueleto.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "huella",
+   "d": "Marca que deja el pie o el dedo al apoyarse sobre una superficie.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "hipo",
+   "d": "Espasmos involuntarios que producen un ruidito repetido y que, según dicen, se quitan con un susto.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "hiena",
+   "d": "Carroñero africano de patas traseras cortas, famoso por un sonido que parece una carcajada.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "higo",
+   "d": "Fruto blando y dulce, de piel verde o morada, con el interior rojizo lleno de pepitas.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "hervir",
+   "d": "Calentar un líquido hasta que burbujea, como el agua para cocer la pasta.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "hormigón",
+   "d": "Mezcla de cemento, arena, grava y agua que al endurecerse sirve para construir edificios.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "huracán",
+   "d": "Tormenta tropical con vientos giratorios de enorme violencia.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "halcón",
+   "d": "Ave rapaz de vista muy aguda que se adiestraba en cetrería para cazar.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "hebilla",
+   "d": "Pieza metálica que sirve para abrochar un cinturón.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "hélice",
+   "d": "Pieza con palas que gira para impulsar un barco o un avión.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "hiedra",
+   "d": "Planta trepadora de hojas siempre verdes que cubre paredes y muros.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "hipoteca",
+   "d": "Préstamo del banco para comprar una vivienda, que queda como garantía del pago.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "holgazán",
+   "d": "Persona a la que no le gusta trabajar ni esforzarse.",
+   "lvl": 2,
+   "s": [
+    "holgazana",
+    "haragán",
+    "haragana"
+   ]
+  },
+  {
+   "w": "hollín",
+   "d": "Polvo negro y grasiento que deja el humo en las chimeneas.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "horquilla",
+   "d": "Pequeña pinza de metal que sirve para sujetar el pelo.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "hortaliza",
+   "d": "Planta comestible que se cultiva para comer, como la lechuga, el pimiento o la zanahoria.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "huérfano",
+   "d": "Niño que ha perdido a su padre y a su madre.",
+   "lvl": 2,
+   "s": [
+    "huérfana"
+   ]
+  },
+  {
+   "w": "husmear",
+   "d": "Olfatear algo con insistencia, como hace un perro, o curiosear en asuntos ajenos.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "hierbabuena",
+   "d": "Planta aromática parecida a la menta que se usa para preparar el mojito.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "hematoma",
+   "d": "Mancha morada que sale en la piel después de un golpe.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "herbívoro",
+   "d": "Dicho de un animal, que se alimenta solo de plantas.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "hocico",
+   "d": "Parte saliente de la cabeza de algunos animales donde están la boca y la nariz, como en el cerdo.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "hojaldre",
+   "d": "Masa de muchas capas finas que sube y queda crujiente al hornearse, como la de las palmeras de bollería.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "hígado",
+   "d": "Órgano grande del abdomen que produce la bilis y filtra la sangre.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "himno",
+   "d": "Composición musical solemne que representa a un país o a un club y suena en actos oficiales.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "hilarante",
+   "d": "Dicho de una situación o un chiste, tan gracioso que provoca carcajadas.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "hedonismo",
+   "d": "Actitud vital que pone el placer como fin principal de la existencia.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "hermético",
+   "d": "Que cierra tan bien que no deja pasar el aire; también, dicho de alguien muy reservado.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "hegemonía",
+   "d": "Dominio o supremacía de un país, grupo o persona sobre los demás.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "histriónico",
+   "d": "Dicho de una persona, exagerada y teatral en sus gestos y emociones.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "hosco",
+   "d": "Dicho de una persona, áspera, poco sociable y de trato desagradable.",
+   "lvl": 3,
+   "s": [
+    "huraño"
+   ]
+  },
+  {
+   "w": "hecatombe",
+   "d": "Desastre de enormes proporciones con muchas víctimas o grandes daños.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "homónimo",
+   "d": "Dicho de una palabra, que se escribe o suena igual que otra pero tiene distinto significado.",
+   "lvl": 3,
+   "s": []
+  }
+ ],
+ "I": [
+  {
+   "w": "iglú",
+   "d": "Casa en forma de cúpula hecha con bloques de hielo, típica de los esquimales.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "isla",
+   "d": "Porción de tierra rodeada de agua por todas partes.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "invierno",
+   "d": "Estación más fría del año, que en España empieza en diciembre.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "incendio",
+   "d": "Fuego grande y descontrolado que arrasa un bosque o un edificio.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "impresora",
+   "d": "Aparato conectado al ordenador que pasa los documentos a papel.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "insecto",
+   "d": "Animal pequeño con seis patas y antenas, como la mosca o la abeja.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "idioma",
+   "d": "Lengua propia de un pueblo o un país, como el francés o el chino.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "imperdible",
+   "d": "Alfiler doblado con un cierre que impide que se suelte o que pinche.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "invitado",
+   "d": "Persona a la que se ha llamado para que acuda a una fiesta o celebración.",
+   "lvl": 1,
+   "s": [
+    "invitada"
+   ]
+  },
+  {
+   "w": "inodoro",
+   "d": "Taza del cuarto de baño, con cisterna, donde se hacen las necesidades.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "iguana",
+   "d": "Reptil verde de aspecto prehistórico, con cresta en el lomo, que algunos tienen como mascota.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "ingeniero",
+   "d": "Profesional que diseña puentes, máquinas o carreteras.",
+   "lvl": 1,
+   "s": [
+    "ingeniera"
+   ]
+  },
+  {
+   "w": "inyección",
+   "d": "Pinchazo con aguja para introducir un medicamento en el cuerpo.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "ingrediente",
+   "d": "Cada uno de los alimentos que forman parte de una receta.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "inundación",
+   "d": "Desbordamiento de agua que cubre calles, casas o campos.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "interruptor",
+   "d": "Mecanismo de la pared que sirve para encender y apagar la luz.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "izquierda",
+   "d": "Lado del cuerpo en el que está el corazón.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "índice",
+   "d": "Dedo situado al lado del pulgar, el que usamos para señalar.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "insomnio",
+   "d": "Trastorno que impide dormir bien por las noches.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "invernadero",
+   "d": "Construcción de plástico o cristal donde se cultivan plantas protegidas del frío.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "imán",
+   "d": "Pieza de metal que atrae el hierro, como las que se pegan en la puerta de la nevera.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "imprenta",
+   "d": "Máquina inventada por Gutenberg para reproducir textos sobre papel.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "incienso",
+   "d": "Resina que al quemarse desprende un humo aromático en iglesias y templos.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "impuesto",
+   "d": "Pago obligatorio que se hace al Estado, como el IVA.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "inquilino",
+   "d": "Persona que vive de alquiler en una vivienda ajena.",
+   "lvl": 2,
+   "s": [
+    "inquilina"
+   ]
+  },
+  {
+   "w": "intérprete",
+   "d": "Persona que traduce de viva voz lo que dice alguien en otro idioma.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "itinerario",
+   "d": "Ruta con los lugares por los que se pasa durante un viaje.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "ironía",
+   "d": "Forma de burla que consiste en decir lo contrario de lo que se quiere dar a entender.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "infusión",
+   "d": "Bebida que se prepara dejando hierbas en agua caliente, como la manzanilla.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "incubadora",
+   "d": "Aparato que mantiene calientes a los bebés prematuros o a los huevos hasta que eclosionan.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "ilusionista",
+   "d": "Artista que hace trucos de magia sobre un escenario.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "inaugurar",
+   "d": "Abrir oficialmente un edificio o un evento, a menudo cortando una cinta.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "incisivo",
+   "d": "Cada uno de los dientes delanteros, planos y afilados, que sirven para cortar.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "ingenuo",
+   "d": "Que se lo cree todo y no ve malicia en nadie.",
+   "lvl": 2,
+   "s": [
+    "ingenua",
+    "inocente"
+   ]
+  },
+  {
+   "w": "injerto",
+   "d": "Trozo de una planta que se une a otra para que crezca en ella; también, tejido trasplantado.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "insignia",
+   "d": "Emblema o distintivo que se lleva en la ropa para mostrar que se pertenece a un grupo.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "intemperie",
+   "d": "Lugar al aire libre, sin techo ni protección contra la lluvia y el frío.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "impermeable",
+   "d": "Prenda de abrigo ligera que protege de la lluvia.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "ileso",
+   "d": "Que sale de un accidente sin sufrir ninguna herida.",
+   "lvl": 2,
+   "s": [
+    "ilesa",
+    "indemne",
+    "incólume"
+   ]
+  },
+  {
+   "w": "intruso",
+   "d": "Persona que entra en un lugar sin permiso.",
+   "lvl": 2,
+   "s": [
+    "intrusa"
+   ]
+  },
+  {
+   "w": "inocuo",
+   "d": "Que no hace daño ni causa ningún perjuicio.",
+   "lvl": 3,
+   "s": [
+    "inofensivo"
+   ]
+  },
+  {
+   "w": "inefable",
+   "d": "Tan sublime o intenso que no se puede expresar con palabras.",
+   "lvl": 3,
+   "s": [
+    "indescriptible",
+    "indecible"
+   ]
+  },
+  {
+   "w": "impávido",
+   "d": "Que no muestra miedo ni se altera ante el peligro.",
+   "lvl": 3,
+   "s": [
+    "impertérrito",
+    "imperturbable"
+   ]
+  },
+  {
+   "w": "idóneo",
+   "d": "Muy adecuado y conveniente para una función o un fin.",
+   "lvl": 3,
+   "s": [
+    "ideal"
+   ]
+  },
+  {
+   "w": "inexorable",
+   "d": "Que no se detiene ni se deja ablandar por súplicas, como el paso del tiempo.",
+   "lvl": 3,
+   "s": [
+    "implacable",
+    "inevitable"
+   ]
+  },
+  {
+   "w": "idiosincrasia",
+   "d": "Rasgos y carácter propios que distinguen a una persona o a un pueblo.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "irascible",
+   "d": "Que se enfada con mucha facilidad.",
+   "lvl": 3,
+   "s": [
+    "iracundo"
+   ]
+  },
+  {
+   "w": "inhóspito",
+   "d": "Dicho de un lugar, desagradable y peligroso, poco apto para vivir.",
+   "lvl": 3,
+   "s": []
+  }
+ ],
+ "J": [
+  {
+   "w": "jirafa",
+   "d": "Animal africano con el cuello larguísimo y la piel llena de manchas marrones.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "jabón",
+   "d": "Producto que hace espuma con el agua y se usa para lavarse las manos.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "jamón",
+   "d": "Pata trasera del cerdo, curada, que se corta en lonchas finas.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "jardín",
+   "d": "Terreno con césped, flores y plantas junto a una casa o en un parque.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "jarra",
+   "d": "Recipiente con asa y pico para servir agua o cerveza en la mesa.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "jaula",
+   "d": "Caja con barrotes donde se encierra a pájaros u otros animales.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "joya",
+   "d": "Adorno de oro, plata o piedras preciosas, como un anillo o un collar.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "juguete",
+   "d": "Objeto con el que se divierten los niños.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "jersey",
+   "d": "Prenda de punto con mangas que se mete por la cabeza para abrigarse.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "jeringuilla",
+   "d": "Instrumento con aguja y émbolo que sirve para poner inyecciones.",
+   "lvl": 1,
+   "s": [
+    "jeringa"
+   ]
+  },
+  {
+   "w": "judía",
+   "d": "Legumbre verde y alargada que se come con su vaina, hervida o salteada.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "jabalí",
+   "d": "Cerdo salvaje del monte, con colmillos y pelo áspero.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "jinete",
+   "d": "Persona que monta a caballo, sobre todo en carreras o espectáculos.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "juez",
+   "d": "Persona que preside un tribunal y dicta las sentencias.",
+   "lvl": 1,
+   "s": [
+    "jueza"
+   ]
+  },
+  {
+   "w": "jefe",
+   "d": "Persona que manda en un trabajo y da órdenes a los empleados.",
+   "lvl": 1,
+   "s": [
+    "jefa"
+   ]
+  },
+  {
+   "w": "jueves",
+   "d": "Día de la semana que va entre el miércoles y el viernes.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "jungla",
+   "d": "Selva tropical muy espesa donde viven tigres, monos y serpientes.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "jarrón",
+   "d": "Vasija decorativa, a menudo de porcelana, donde se ponen flores.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "jubilado",
+   "d": "Persona que ha dejado de trabajar por su edad y cobra una pensión.",
+   "lvl": 1,
+   "s": [
+    "jubilada"
+   ]
+  },
+  {
+   "w": "joroba",
+   "d": "Bulto en la espalda, como el que tienen los camellos.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "jarabe",
+   "d": "Medicina líquida y dulce que se toma a cucharadas, por ejemplo para la tos.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "jaqueca",
+   "d": "Dolor de cabeza fuerte y persistente que a veces obliga a estar a oscuras.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "jauría",
+   "d": "Grupo de perros que cazan juntos.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "jerga",
+   "d": "Lenguaje especial que usan entre sí los miembros de un grupo o una profesión.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "jeroglífico",
+   "d": "Escritura de dibujos y símbolos del antiguo Egipto; también, pasatiempo de adivinar una frase con dibujos.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "jerarquía",
+   "d": "Orden por grados o categorías, de mayor a menor importancia, dentro de una organización.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "jornalero",
+   "d": "Trabajador del campo que cobra por cada día trabajado.",
+   "lvl": 2,
+   "s": [
+    "jornalera"
+   ]
+  },
+  {
+   "w": "juglar",
+   "d": "Artista ambulante de la Edad Media que recitaba poemas y cantaba por las plazas.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "jurado",
+   "d": "Grupo de personas que decide un premio en un concurso o la culpabilidad de un acusado.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "jolgorio",
+   "d": "Fiesta animada y bulliciosa con mucha diversión.",
+   "lvl": 2,
+   "s": [
+    "juerga",
+    "jarana"
+   ]
+  },
+  {
+   "w": "jengibre",
+   "d": "Raíz de sabor picante y fresco que se usa en infusiones y en la cocina asiática.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "jazmín",
+   "d": "Planta trepadora de flores blancas y pequeñas con un perfume muy intenso.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "jilguero",
+   "d": "Pájaro cantor pequeño, de cara roja y alas con franjas amarillas.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "jadear",
+   "d": "Respirar de forma rápida y entrecortada por el cansancio.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "jabalina",
+   "d": "Lanza que se arroja lo más lejos posible en una prueba de atletismo.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "junco",
+   "d": "Planta de tallos largos, finos y flexibles que crece junto al agua.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "jaguar",
+   "d": "Gran felino americano de piel con manchas, parecido al leopardo.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "jaque",
+   "d": "Aviso en el ajedrez de que el rey está amenazado.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "juramento",
+   "d": "Promesa solemne que se hace poniendo a Dios o algo sagrado por testigo.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "jugoso",
+   "d": "Dicho de una fruta o un filete, que suelta mucho zumo o líquido.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "jactancia",
+   "d": "Presunción de quien alardea de sus méritos o de lo que tiene.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "jovial",
+   "d": "Dicho de una persona, alegre, animada y de carácter abierto y cordial.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "jocoso",
+   "d": "Dicho de un comentario o un tono, gracioso y en broma, con intención de hacer reír.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "júbilo",
+   "d": "Alegría muy intensa que se manifiesta de forma visible.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "jirón",
+   "d": "Trozo desgarrado de una tela o de una prenda.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "jamelgo",
+   "d": "Caballo flaco, viejo y desgarbado, de aspecto lamentable, como Rocinante.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "jurisprudencia",
+   "d": "Conjunto de sentencias de los tribunales que sirve de referencia para resolver casos parecidos.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "jerigonza",
+   "d": "Lenguaje complicado o difícil de entender, como el que usan entre sí los de un oficio o un grupo.",
+   "lvl": 3,
+   "s": [
+    "jerga"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1511 @@
+{
+ "P": [
+  {
+   "w": "paraguas",
+   "d": "Utensilio plegable de tela y varillas que se abre sobre la cabeza cuando llueve.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "pijama",
+   "d": "Conjunto de pantalón y camisa cómodos que nos ponemos para dormir.",
+   "lvl": 1,
+   "s": [
+    "piyama"
+   ]
+  },
+  {
+   "w": "pañuelo",
+   "d": "Trozo cuadrado de tela o de papel que se usa para sonarse la nariz.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "peluquero",
+   "d": "Profesional que corta, lava y peina el cabello de sus clientes.",
+   "lvl": 1,
+   "s": [
+    "peluquera"
+   ]
+  },
+  {
+   "w": "pizarra",
+   "d": "Superficie oscura colgada en la pared del aula donde se escribe y se borra.",
+   "lvl": 1,
+   "s": [
+    "pizarrón"
+   ]
+  },
+  {
+   "w": "pimienta",
+   "d": "Especia picante, negra o blanca, que suele acompañar a la sal en la mesa.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "persiana",
+   "d": "Cierre de láminas que se sube y se baja en las ventanas para regular la luz.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "pulpo",
+   "d": "Molusco marino de ocho tentáculos que se sirve a la gallega con pimentón.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "paella",
+   "d": "Plato valenciano de arroz amarillo que se cocina en un recipiente ancho y plano.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "pegamento",
+   "d": "Sustancia que sirve para unir dos superficies, como el papel o la madera.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "pasaporte",
+   "d": "Documento oficial que hay que llevar para viajar a muchos países extranjeros.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "piscina",
+   "d": "Estanque artificial lleno de agua para nadar y bañarse, a veces con trampolín.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "pendiente",
+   "d": "Joya que se lleva colgando o prendida en el lóbulo de la oreja.",
+   "lvl": 1,
+   "s": [
+    "pendientes"
+   ]
+  },
+  {
+   "w": "pestaña",
+   "d": "Cada uno de los pelos que crecen en el borde del párpado y protegen el ojo.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "panadero",
+   "d": "Persona que madruga para hornear las barras y hogazas que vende cada mañana.",
+   "lvl": 1,
+   "s": [
+    "panadera"
+   ]
+  },
+  {
+   "w": "plátano",
+   "d": "Fruta alargada y curva de piel amarilla, muy típica de Canarias.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "pingüino",
+   "d": "Ave marina blanca y negra que no vuela y camina torpemente por el hielo.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "palomitas",
+   "d": "Granos de maíz que revientan al calentarse y se comen en el cine.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "paracaídas",
+   "d": "Gran tela que se despliega y frena el descenso de quien salta desde un avión.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "payaso",
+   "d": "Artista de circo con nariz roja y zapatones que hace reír al público.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "pergamino",
+   "d": "Piel de animal curtida y estirada que se usaba antiguamente para escribir.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "péndulo",
+   "d": "Peso colgado de un hilo o una varilla que oscila de un lado a otro, como en algunos relojes.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "pelícano",
+   "d": "Ave acuática de pico largo con una gran bolsa debajo para guardar los peces.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "pirámide",
+   "d": "Monumento egipcio de base cuadrada y caras triangulares que servía de tumba a los faraones.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "plancton",
+   "d": "Conjunto de organismos diminutos que flotan en el agua y sirven de alimento a las ballenas.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "partitura",
+   "d": "Texto con las notas musicales de una obra que el músico lee para tocarla.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "pentagrama",
+   "d": "Conjunto de cinco líneas horizontales sobre las que se escriben las notas musicales.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "prismáticos",
+   "d": "Instrumento de dos tubos con lentes para ver de lejos usando los dos ojos.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "pinacoteca",
+   "d": "Museo o galería dedicada exclusivamente a exponer cuadros.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "pétalo",
+   "d": "Cada una de las hojas de colores que forman la corola de una flor.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "pólvora",
+   "d": "Mezcla explosiva que se usa en los fuegos artificiales y en los cartuchos.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "portavoz",
+   "d": "Persona encargada de hablar públicamente en nombre de un partido, un gobierno o un grupo.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "paréntesis",
+   "d": "Pareja de signos curvos que encierran una aclaración dentro de una frase.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "pasamontañas",
+   "d": "Gorro de punto que cubre toda la cabeza y la cara, dejando a la vista solo los ojos.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "piragua",
+   "d": "Embarcación larga, estrecha y ligera que se impulsa con una pala doble.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "polea",
+   "d": "Rueda con un canal por donde pasa una cuerda, usada para subir pesos con menos esfuerzo.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "perímetro",
+   "d": "Longitud total del contorno de una figura geométrica.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "presbicia",
+   "d": "Vista cansada: defecto que aparece con la edad y dificulta leer de cerca.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "puercoespín",
+   "d": "Mamífero roedor que tiene el lomo cubierto de largas púas.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "pupitre",
+   "d": "Mesa individual de colegio, a menudo con la tapa inclinada para escribir.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "pusilánime",
+   "d": "Falto de valor y de coraje para afrontar dificultades o tomar decisiones.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "perenne",
+   "d": "Que dura indefinidamente; se dice de las hojas que no se caen en otoño.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "palíndromo",
+   "d": "Palabra o frase que se lee igual de izquierda a derecha que de derecha a izquierda.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "parsimonia",
+   "d": "Lentitud y calma excesivas a la hora de hacer las cosas.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "prolijo",
+   "d": "Demasiado largo y detallado, que se extiende más de lo necesario.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "panacea",
+   "d": "Supuesto remedio capaz de curar todos los males o resolver cualquier problema.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "perspicaz",
+   "d": "Que capta con rapidez lo que a los demás les pasa desapercibido.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "procrastinar",
+   "d": "Dejar sistemáticamente para más tarde las tareas pendientes, sustituyéndolas por otras más agradables.",
+   "lvl": 3,
+   "s": []
+  }
+ ],
+ "Q": [
+  {
+   "w": "queso",
+   "d": "Alimento que se obtiene cuajando la leche; puede ser fresco, curado o semicurado.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "quiosco",
+   "d": "Pequeño puesto en la calle donde se venden periódicos, revistas y chucherías.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "quemadura",
+   "d": "Herida en la piel causada por el fuego o por algo muy caliente.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "química",
+   "d": "Ciencia que estudia la composición de las sustancias y cómo reaccionan entre sí.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "quiniela",
+   "d": "Apuesta semanal sobre los resultados del fútbol que se rellena con unos, equis y doses.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "quejica",
+   "d": "Persona que se lamenta continuamente por todo, aunque no tenga motivo.",
+   "lvl": 1,
+   "s": [
+    "quejicoso",
+    "quejumbroso"
+   ]
+  },
+  {
+   "w": "quitamanchas",
+   "d": "Producto que elimina la suciedad difícil de la ropa, como la de vino o grasa.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "quitaesmalte",
+   "d": "Líquido que se usa para retirar la pintura de las uñas.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "quincena",
+   "d": "Periodo de dos semanas; por ejemplo, la primera mitad de un mes.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "mosquito",
+   "d": "Insecto pequeño que zumba por la noche y cuya picadura deja ronchas.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "parque",
+   "d": "Zona verde de la ciudad con árboles, bancos y columpios para pasear y jugar.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "esquina",
+   "d": "Punto donde se juntan dos calles o dos paredes formando un ángulo.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "mantequilla",
+   "d": "Grasa amarillenta de la leche que se unta en las tostadas.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "raqueta",
+   "d": "Pala con cuerdas tensas que se usa para jugar al tenis.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "chaqueta",
+   "d": "Prenda con mangas y botones, abierta por delante, que se lleva sobre la camisa.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "etiqueta",
+   "d": "Trozo de tela cosido a la ropa que indica la talla y cómo lavarla.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "biquini",
+   "d": "Traje de baño femenino compuesto por dos piezas separadas.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "croqueta",
+   "d": "Porción de bechamel rebozada y frita, a menudo con jamón o pollo.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "esquí",
+   "d": "Deporte que consiste en deslizarse montaña abajo por la nieve con dos tablas en los pies.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "orquesta",
+   "d": "Gran conjunto de músicos que tocan juntos dirigidos por alguien con batuta.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "quirófano",
+   "d": "Sala de un hospital donde los cirujanos operan a los pacientes.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "quijada",
+   "d": "Mandíbula de los animales con dientes, como la del burro o el caballo.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "quiebra",
+   "d": "Situación de una empresa que no puede pagar sus deudas y tiene que cerrar.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "quisquilloso",
+   "d": "Que se molesta o pone pegas por cualquier pequeñez.",
+   "lvl": 2,
+   "s": [
+    "tiquismiquis"
+   ]
+  },
+  {
+   "w": "quilate",
+   "d": "Unidad que mide la pureza del oro o el peso de los diamantes.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "querubín",
+   "d": "Ángel representado como un niño de mejillas sonrosadas y pequeñas alas.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "quinteto",
+   "d": "Grupo musical formado por cinco intérpretes.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "quilla",
+   "d": "Pieza que recorre por debajo el casco de un barco, de proa a popa.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "quehacer",
+   "d": "Tarea u ocupación pendiente; en plural, las faenas de la casa.",
+   "lvl": 2,
+   "s": [
+    "quehaceres"
+   ]
+  },
+  {
+   "w": "mezquita",
+   "d": "Templo donde rezan los musulmanes, como la famosa de Córdoba.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "orquídea",
+   "d": "Flor exótica de formas vistosas muy apreciada como planta ornamental.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "arqueólogo",
+   "d": "Científico que excava yacimientos para estudiar civilizaciones antiguas.",
+   "lvl": 2,
+   "s": [
+    "arqueóloga"
+   ]
+  },
+  {
+   "w": "esqueleto",
+   "d": "Conjunto de todos los huesos de un cuerpo.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "boquerón",
+   "d": "Pez pequeño y plateado que se come frito o en vinagre.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "maniquí",
+   "d": "Muñeco de tamaño humano que se usa para exhibir ropa en los escaparates.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "mosquetero",
+   "d": "Soldado armado con un arma de fuego antigua, como los de la novela de Dumas.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "jaqueca",
+   "d": "Dolor de cabeza intenso y recurrente que suele afectar a un solo lado.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "taquilla",
+   "d": "Ventanilla donde se venden las entradas de un cine o un teatro.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "arlequín",
+   "d": "Personaje cómico de la comedia italiana vestido con un traje de rombos de colores.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "banquete",
+   "d": "Comida espléndida y abundante con muchos invitados, como la de una boda.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "quimera",
+   "d": "Ilusión o sueño imposible que uno imagina alcanzable; también, monstruo mitológico.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "quintaesencia",
+   "d": "Lo más puro, refinado y representativo de algo.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "quiromancia",
+   "d": "Supuesto arte de adivinar el futuro leyendo las líneas de la mano.",
+   "lvl": 3,
+   "s": [
+    "quiromancía"
+   ]
+  },
+  {
+   "w": "soliloquio",
+   "d": "Discurso de un personaje que habla consigo mismo en voz alta.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "aquelarre",
+   "d": "Reunión nocturna de brujas, según la tradición popular.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "alambique",
+   "d": "Aparato que se usa para destilar licores como el orujo.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "inquina",
+   "d": "Antipatía o mala voluntad persistente hacia alguien.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "obsequioso",
+   "d": "Excesivamente atento y servil, siempre deseoso de agradar a los demás.",
+   "lvl": 3,
+   "s": []
+  }
+ ],
+ "R": [
+  {
+   "w": "regadera",
+   "d": "Recipiente con asa y un pitorro agujereado para echar agua a las plantas.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "rascacielos",
+   "d": "Edificio altísimo de muchas plantas, como los de Nueva York.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "relámpago",
+   "d": "Destello de luz que ilumina el cielo durante una tormenta, justo antes del trueno.",
+   "lvl": 1,
+   "s": [
+    "rayo"
+   ]
+  },
+  {
+   "w": "rodilla",
+   "d": "Articulación que une el muslo con la pierna y nos permite doblarla.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "rotulador",
+   "d": "Utensilio para pintar o escribir con punta de fieltro y tinta de colores.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "ratón",
+   "d": "Aparato pequeño que se mueve sobre la mesa para manejar la flecha en la pantalla del ordenador.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "rinoceronte",
+   "d": "Gran mamífero de piel gruesa con uno o dos cuernos sobre el hocico.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "remo",
+   "d": "Pala larga con la que se impulsa una barca.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "receta",
+   "d": "Instrucciones para preparar un plato; también, la nota del médico con los medicamentos.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "rebanada",
+   "d": "Porción delgada que se corta a lo ancho de una barra de pan.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "radiografía",
+   "d": "Imagen del interior del cuerpo que permite al médico comprobar si hay un hueso roto.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "ruleta",
+   "d": "Juego de casino con una rueda giratoria numerada y una bolita.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "rastrillo",
+   "d": "Herramienta de jardín con púas para recoger las hojas secas.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "resfriado",
+   "d": "Catarro leve con mocos, estornudos y algo de malestar.",
+   "lvl": 1,
+   "s": [
+    "resfrío"
+   ]
+  },
+  {
+   "w": "rotonda",
+   "d": "Cruce circular donde los coches giran alrededor de una isleta central.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "rubio",
+   "d": "Se dice del pelo de color dorado o amarillento.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "ramo",
+   "d": "Conjunto de flores atadas que se regala o que lanza la novia en la boda.",
+   "lvl": 1,
+   "s": [
+    "ramillete"
+   ]
+  },
+  {
+   "w": "retrovisor",
+   "d": "Espejo del coche que muestra lo que viene por detrás.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "rompecabezas",
+   "d": "Juego de piezas que hay que encajar para formar una imagen.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "ración",
+   "d": "Porción de comida que se pide en un bar para compartir.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "remolino",
+   "d": "Movimiento giratorio y rápido del agua o del aire.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "ruiseñor",
+   "d": "Pájaro pequeño famoso por su canto melodioso, sobre todo de noche.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "reno",
+   "d": "Ciervo de las regiones árticas, de grandes cuernas, que según la tradición ayuda a Papá Noel.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "ronquido",
+   "d": "Ruido áspero que hacen algunas personas al respirar mientras duermen.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "retaguardia",
+   "d": "Parte de un ejército que va detrás o se queda lejos del frente.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "rúbrica",
+   "d": "Trazo o garabato que se añade a la firma.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "rodaballo",
+   "d": "Pez plano de forma casi redonda, muy apreciado en la cocina.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "retablo",
+   "d": "Conjunto de pinturas o esculturas que decora la parte trasera del altar de una iglesia.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "rótula",
+   "d": "Hueso pequeño y plano situado en la parte delantera de la articulación de la pierna.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "redil",
+   "d": "Corral donde se encierra el ganado, sobre todo las ovejas.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "rehén",
+   "d": "Persona retenida por secuestradores como garantía para conseguir lo que exigen.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "rumiante",
+   "d": "Animal que mastica dos veces lo que come, como la vaca o la oveja.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "rocío",
+   "d": "Gotitas de agua que aparecen sobre las plantas al amanecer.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "regaliz",
+   "d": "Raíz dulce que se chupa; también, golosina en tiras negras o rojas.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "ráfaga",
+   "d": "Golpe de viento fuerte y breve; también, serie rápida de disparos.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "rapaz",
+   "d": "Ave cazadora de garras fuertes y pico curvo, como el águila o el halcón.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "repostería",
+   "d": "Arte de elaborar pasteles, tartas y otros dulces.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "rosario",
+   "d": "Sarta de cuentas que se va pasando entre los dedos al rezar.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "riñonera",
+   "d": "Bolsa pequeña que se lleva atada a la cintura.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "rebeca",
+   "d": "Prenda de punto, sin cuello y abotonada por delante, que se pone sobre la blusa.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "recóndito",
+   "d": "Muy escondido y reservado; se dice de un lugar oculto o de un sentimiento íntimo.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "reticente",
+   "d": "Que muestra reservas o desconfianza ante algo y se resiste a aceptarlo.",
+   "lvl": 3,
+   "s": [
+    "reacio"
+   ]
+  },
+  {
+   "w": "rocambolesco",
+   "d": "Extraordinario y enrevesado, lleno de peripecias increíbles.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "rimbombante",
+   "d": "Ostentoso y llamativo en exceso; dicho de un lenguaje, grandilocuente.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "rubicundo",
+   "d": "De cara rojiza y aspecto saludable.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "recalcitrante",
+   "d": "Que se obstina en sus errores o en su actitud a pesar de todo.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "reyerta",
+   "d": "Pelea violenta y desordenada entre varias personas, a veces con armas.",
+   "lvl": 3,
+   "s": [
+    "riña",
+    "refriega"
+   ]
+  },
+  {
+   "w": "resiliencia",
+   "d": "Capacidad de superar las adversidades y salir fortalecido de ellas.",
+   "lvl": 3,
+   "s": []
+  }
+ ],
+ "S": [
+  {
+   "w": "sartén",
+   "d": "Recipiente redondo, poco profundo y con mango largo, que se usa para freír.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "sacapuntas",
+   "d": "Utensilio pequeño con una cuchilla para afilar los lápices.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "servilleta",
+   "d": "Trozo de tela o papel para limpiarse la boca y las manos al comer.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "sandía",
+   "d": "Fruta grande de cáscara verde y pulpa roja con pepitas negras.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "semáforo",
+   "d": "Aparato con luces roja, ámbar y verde que regula el tráfico.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "sombrilla",
+   "d": "Gran parasol que se clava en la arena de la playa.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "submarino",
+   "d": "Embarcación capaz de navegar sumergida bajo el agua.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "sello",
+   "d": "Pequeña estampa que se pega en el sobre para enviar una carta por correo.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "sobrino",
+   "d": "Hijo de tu hermano o de tu hermana.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "salchicha",
+   "d": "Embutido alargado que se mete en un panecillo para hacer un perrito caliente.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "serpiente",
+   "d": "Reptil sin patas, de cuerpo alargado, que en algunos casos es venenoso.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "sudadera",
+   "d": "Prenda deportiva de algodón con mangas largas, muchas veces con capucha.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "secador",
+   "d": "Aparato eléctrico que echa aire caliente para el pelo mojado.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "sirena",
+   "d": "Ser fantástico mitad mujer y mitad pez; también, la alarma de las ambulancias.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "saltamontes",
+   "d": "Insecto verde de largas patas traseras que da grandes brincos por el campo.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "sujetador",
+   "d": "Prenda interior femenina que recoge y realza el pecho.",
+   "lvl": 1,
+   "s": [
+    "sostén"
+   ]
+  },
+  {
+   "w": "sobaco",
+   "d": "Hueco que hay debajo del brazo, donde se une con el hombro.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "seta",
+   "d": "Hongo con sombrero que se recoge en el monte en otoño.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "sábana",
+   "d": "Pieza de tela que se pone sobre el colchón de la cama.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "sonajero",
+   "d": "Juguete de bebé que hace ruido al agitarlo.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "sacacorchos",
+   "d": "Utensilio con una espiral metálica que sirve para abrir botellas de vino.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "salmonete",
+   "d": "Pez rojizo del Mediterráneo, muy sabroso frito.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "sarcófago",
+   "d": "Ataúd de piedra, como los que guardaban las momias egipcias.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "salvavidas",
+   "d": "Flotador en forma de aro que se lanza a quien se está ahogando.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "sotana",
+   "d": "Vestidura larga y negra, abotonada de arriba abajo, que llevan algunos sacerdotes.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "sinfonía",
+   "d": "Gran composición musical en varios movimientos, como la Novena de Beethoven.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "sonámbulo",
+   "d": "Persona que camina o habla mientras está dormida.",
+   "lvl": 2,
+   "s": [
+    "sonámbula"
+   ]
+  },
+  {
+   "w": "sardana",
+   "d": "Danza tradicional catalana que se baila en corro, cogidos de la mano.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "sauce",
+   "d": "Árbol de ramas colgantes que crece junto a los ríos; una variedad se llama llorón.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "sinónimo",
+   "d": "Palabra que significa lo mismo, o casi lo mismo, que otra.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "sílaba",
+   "d": "Cada uno de los golpes de voz en que se divide una palabra.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "saxofón",
+   "d": "Instrumento de viento metálico y curvado, muy típico del jazz.",
+   "lvl": 2,
+   "s": [
+    "saxófono",
+    "saxo"
+   ]
+  },
+  {
+   "w": "sobremesa",
+   "d": "Rato de charla que se alarga después de comer, sin levantarse.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "surco",
+   "d": "Zanja alargada que abre el arado en la tierra.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "solsticio",
+   "d": "Momento del año en que el día es el más largo o el más corto.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "sanguijuela",
+   "d": "Gusano de charca que se adhiere a la piel para alimentarse; antes se usaba en medicina.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "serrín",
+   "d": "Polvo que suelta la madera al cortarla.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "sedal",
+   "d": "Hilo de la caña de pescar del que cuelga el anzuelo.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "subasta",
+   "d": "Venta pública en la que el objeto se lo lleva quien más dinero ofrece.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "satélite",
+   "d": "Cuerpo que gira alrededor de un planeta, como la Luna alrededor de la Tierra.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "soslayar",
+   "d": "Esquivar o eludir una dificultad o un asunto incómodo.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "sempiterno",
+   "d": "Que no tiene fin; que ha durado y durará por los siglos de los siglos.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "sibarita",
+   "d": "Persona aficionada a los placeres refinados, sobre todo a la buena mesa.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "subrepticio",
+   "d": "Que se hace o se consigue a escondidas y de manera ilícita.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "socarrón",
+   "d": "Que se burla con disimulo, con ironía y picardía.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "superfluo",
+   "d": "Innecesario, que sobra o no aporta nada útil.",
+   "lvl": 3,
+   "s": [
+    "sobrante"
+   ]
+  },
+  {
+   "w": "sucinto",
+   "d": "Breve y concreto, expresado en pocas palabras.",
+   "lvl": 3,
+   "s": [
+    "sumario"
+   ]
+  },
+  {
+   "w": "sórdido",
+   "d": "Sucio, miserable y moralmente despreciable, como un ambiente de los bajos fondos.",
+   "lvl": 3,
+   "s": []
+  }
+ ],
+ "T": [
+  {
+   "w": "tijeras",
+   "d": "Herramienta de dos hojas cruzadas que se usa para cortar papel o tela.",
+   "lvl": 1,
+   "s": [
+    "tijera"
+   ]
+  },
+  {
+   "w": "tiburón",
+   "d": "Pez marino de gran tamaño con varias filas de dientes afilados.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "tortilla",
+   "d": "Plato de huevo batido y cuajado, muy popular con patatas y cebolla.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "termómetro",
+   "d": "Instrumento que sirve para comprobar si alguien tiene fiebre.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "tenedor",
+   "d": "Cubierto con púas que se usa para pinchar la comida.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "tostadora",
+   "d": "Electrodoméstico que dora el pan de molde para el desayuno.",
+   "lvl": 1,
+   "s": [
+    "tostador"
+   ]
+  },
+  {
+   "w": "trompeta",
+   "d": "Instrumento de viento metálico con tres pistones, muy presente en el jazz.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "tortuga",
+   "d": "Reptil lento que se esconde dentro de su caparazón.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "toalla",
+   "d": "Pieza de tela absorbente para secarse al salir de la ducha.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "tiza",
+   "d": "Barrita blanca o de colores para escribir en el encerado.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "tirita",
+   "d": "Pequeño apósito adhesivo para tapar cortes y heridas leves.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "taburete",
+   "d": "Asiento sin respaldo ni brazos, como los de la barra de un bar.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "tendedero",
+   "d": "Lugar o armazón donde se cuelga la ropa mojada para que se seque.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "trineo",
+   "d": "Vehículo sin ruedas que se desliza sobre la nieve, a veces tirado por perros.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "tobillo",
+   "d": "Articulación que une el pie con la pierna.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "teclado",
+   "d": "Parte del ordenador con letras y números que se pulsan para escribir.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "tatuaje",
+   "d": "Dibujo grabado con tinta en la piel de forma permanente.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "turrón",
+   "d": "Dulce navideño de almendras y miel que puede ser duro o blando.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "tractor",
+   "d": "Vehículo agrícola con grandes ruedas traseras para arar y tirar de remolques.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "trébol",
+   "d": "Planta de hojas divididas en tres; encontrar una de cuatro da buena suerte.",
+   "lvl": 1,
+   "s": []
+  },
+  {
+   "w": "tobogán",
+   "d": "Rampa de los parques infantiles por la que los niños se deslizan sentados.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "telescopio",
+   "d": "Instrumento con lentes o espejos para observar los astros lejanos.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "trapecista",
+   "d": "Acróbata de circo que hace piruetas colgado en el aire.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "tiovivo",
+   "d": "Atracción de feria con caballitos y cochecitos que giran en círculo.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "termita",
+   "d": "Insecto que vive en colonias y devora la madera de muebles y casas.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "tenazas",
+   "d": "Herramienta de metal con dos brazos articulados que se usa para arrancar clavos.",
+   "lvl": 2,
+   "s": [
+    "tenaza"
+   ]
+  },
+  {
+   "w": "tímpano",
+   "d": "Membrana del oído que vibra al recibir los sonidos.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "tejón",
+   "d": "Mamífero nocturno de patas cortas y cara con franjas blancas y negras.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "tornado",
+   "d": "Columna de aire que gira violentamente en forma de embudo arrasándolo todo.",
+   "lvl": 2,
+   "s": [
+    "torbellino"
+   ]
+  },
+  {
+   "w": "tragaluz",
+   "d": "Ventana abierta en el techo o en lo alto de una pared.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "trinchera",
+   "d": "Zanja que cavan los soldados para protegerse del fuego enemigo.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "tesorero",
+   "d": "Persona que guarda y administra el dinero de una asociación.",
+   "lvl": 2,
+   "s": [
+    "tesorera"
+   ]
+  },
+  {
+   "w": "tómbola",
+   "d": "Rifa de feria en la que se compran boletos para ganar regalos.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "testamento",
+   "d": "Documento en el que alguien deja dicho quién heredará sus bienes al morir.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "trilogía",
+   "d": "Conjunto de tres obras con argumento común, como tres novelas o películas.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "torniquete",
+   "d": "Venda muy apretada para detener una hemorragia en un brazo o una pierna.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "tamiz",
+   "d": "Colador de malla muy fina que se usa para cribar la harina.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "tartamudo",
+   "d": "Persona que habla entrecortadamente, repitiendo sonidos sin querer.",
+   "lvl": 2,
+   "s": [
+    "tartamuda"
+   ]
+  },
+  {
+   "w": "tocayo",
+   "d": "Persona que se llama igual que otra.",
+   "lvl": 2,
+   "s": [
+    "tocaya"
+   ]
+  },
+  {
+   "w": "tuétano",
+   "d": "Sustancia blanda que hay en el interior de los huesos.",
+   "lvl": 2,
+   "s": []
+  },
+  {
+   "w": "taciturno",
+   "d": "Callado, melancólico y poco comunicativo, que habla lo justo.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "timorato",
+   "d": "Asustadizo e indeciso, que se escandaliza fácilmente por exceso de escrúpulos.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "tergiversar",
+   "d": "Dar una interpretación falsa a unas palabras o a unos hechos.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "trashumancia",
+   "d": "Traslado del ganado de unos pastos a otros según la estación del año.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "truculento",
+   "d": "Que exagera la crueldad o el dramatismo hasta causar horror.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "tácito",
+   "d": "Que no se dice expresamente pero se sobreentiende.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "taimado",
+   "d": "Astuto y disimulado para engañar a los demás.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "tétrico",
+   "d": "Lúgubre y sombrío, de una tristeza que inquieta.",
+   "lvl": 3,
+   "s": [
+    "tenebroso"
+   ]
+  }
+ ]
+}

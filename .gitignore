@@ -1,0 +1,15 @@
+# Música: nunca se sube (tiene derechos de autor). Se carga en el móvil con canciones.zip
+app/clips/
+app/data/songs.json
+canciones.zip
+canciones.zip.part
+tools/clips_log.txt
+tools/clips_errors.json
+
+# Lista de frecuencias descargada (ver README)
+tools/freq/
+
+# Local
+.claude/
+__pycache__/
+*.pyc
