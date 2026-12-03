@@ -7,7 +7,7 @@ const SHELL = [
   'manifest.webmanifest',
   'css/app.css',
   'js/main.js', 'js/nav.js', 'js/store.js', 'js/ui.js', 'js/text.js', 'js/sfx.js', 'js/data.js', 'js/songs.js',
-  'js/canciones.js', 'js/pistas.js', 'js/memoria.js', 'js/rosco.js',
+  'js/canciones.js', 'js/pistas.js', 'js/memoria.js', 'js/rosco.js', 'js/repaso.js',
   'data/rosco.json', 'data/pistas.json', 'data/memoria.json',
   'icons/icon-192.png', 'icons/icon-512.png',
 ];

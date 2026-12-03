@@ -1,0 +1,616 @@
+{
+ "F": [
+  {
+   "w": "fatuo",
+   "d": "Necio y presuntuoso, que presume con vanidad ridícula de unos méritos que en realidad no tiene.",
+   "lvl": 3,
+   "s": [
+    "fatua"
+   ]
+  },
+  {
+   "w": "fustigar",
+   "d": "Azotar a alguien con un látigo o una vara; también, censurar o criticar con gran dureza.",
+   "lvl": 3,
+   "s": [
+    "flagelar"
+   ]
+  },
+  {
+   "w": "filibustero",
+   "d": "Pirata de los siglos XVII y XVIII que saqueaba las posesiones españolas en el mar de las Antillas.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "flagrante",
+   "d": "Que se está cometiendo en ese mismo instante; también, tan evidente que no necesita pruebas.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "fruición",
+   "d": "Goce intenso y complacido con que se disfruta de algo, como al saborear despacio un buen plato.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "fastuoso",
+   "d": "Lleno de lujo, riqueza y esplendor, como un palacio o una boda celebrada por todo lo alto.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "farfullar",
+   "d": "Hablar muy deprisa y de forma atropellada, de manera que apenas se entiende lo que se dice.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "fenecer",
+   "d": "Morir; también, dicho de un plazo, de una época o de un asunto, llegar a su fin.",
+   "lvl": 3,
+   "s": [
+    "fallecer"
+   ]
+  },
+  {
+   "w": "fementido",
+   "d": "Que falta a su palabra y a la fe jurada; desleal, traidor y engañoso.",
+   "lvl": 4,
+   "s": [
+    "fementida",
+    "felón",
+    "felona"
+   ]
+  },
+  {
+   "w": "faramalla",
+   "d": "Charla artificiosa y enredada con la que se pretende engañar o embaucar a alguien.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "fruslería",
+   "d": "Cosa de muy poco valor o importancia; también, dicho o hecho sin ninguna sustancia.",
+   "lvl": 4,
+   "s": [
+    "friolera"
+   ]
+  },
+  {
+   "w": "florilegio",
+   "d": "Colección de fragmentos escogidos de distintas obras literarias, a modo de antología.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "facundia",
+   "d": "Facilidad para hablar con soltura y abundancia de palabras, a menudo de forma excesiva.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "filípica",
+   "d": "Discurso o reprensión dura y violenta dirigida contra alguien.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "férula",
+   "d": "Autoridad o dominio despótico bajo el que alguien vive sometido; también, tablilla para inmovilizar un hueso roto.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "fámulo",
+   "d": "Criado o sirviente doméstico, en especial el que sirve en un colegio o en una comunidad.",
+   "lvl": 4,
+   "s": [
+    "fámula"
+   ]
+  },
+  {
+   "w": "filfa",
+   "d": "Mentira o noticia falsa, sobre todo la que circula y se cuenta como si fuera cierta.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "fautor",
+   "d": "Persona que ayuda o favorece a otra, sobre todo en algo censurable; cómplice.",
+   "lvl": 4,
+   "s": [
+    "fautora"
+   ]
+  }
+ ],
+ "G": [
+  {
+   "w": "gazmoño",
+   "d": "Que finge una devoción, unos escrúpulos o unas virtudes que no tiene; mojigato.",
+   "lvl": 3,
+   "s": [
+    "gazmoña"
+   ]
+  },
+  {
+   "w": "gerifalte",
+   "d": "Persona que ocupa un cargo importante y manda mucho; también, halcón de gran tamaño.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "gozne",
+   "d": "Herraje articulado sobre el que giran las hojas de puertas y ventanas; bisagra.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "gravamen",
+   "d": "Carga u obligación económica que pesa sobre alguien o sobre un bien, como un impuesto.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "gresca",
+   "d": "Riña o pelea entre varias personas, con mucho alboroto y griterío.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "guiñapo",
+   "d": "Persona muy abatida, débil o maltrecha; también, trapo viejo, sucio y roto.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "gazapo",
+   "d": "Error que se comete por descuido al hablar o al escribir; también, cría del conejo.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "galeote",
+   "d": "Condenado que cumplía su pena remando en las galeras.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "gazuza",
+   "d": "Hambre, muchas ganas de comer, sobre todo cuando aprieta de verdad.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "galbana",
+   "d": "Pereza, desidia o falta de ganas de hacer cualquier cosa.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "gárrulo",
+   "d": "Dicho de una persona, muy habladora y charlatana; dicho de un ave, que gorjea sin parar.",
+   "lvl": 4,
+   "s": [
+    "gárrula"
+   ]
+  },
+  {
+   "w": "gaudeamus",
+   "d": "Fiesta o celebración alegre con comida y bebida en abundancia; regocijo.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "garlito",
+   "d": "Trampa o celada que se tiende a alguien para perjudicarlo; también, nasa para pescar.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "gatuperio",
+   "d": "Mezcla incoherente de cosas que no casan entre sí; también, enredo o intriga turbia.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "glabro",
+   "d": "Que no tiene pelo en la cabeza o en el cuerpo; calvo o lampiño.",
+   "lvl": 4,
+   "s": [
+    "glabra"
+   ]
+  },
+  {
+   "w": "guarismo",
+   "d": "Cada uno de los signos o cifras con que se expresa una cantidad, como los números arábigos.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "gollería",
+   "d": "Manjar exquisito y delicado; también, capricho o refinamiento superfluo que se pide de más.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "gaznápiro",
+   "d": "Persona palurda, simple y torpe, que se queda embobada ante cualquier cosa.",
+   "lvl": 4,
+   "s": [
+    "gaznápira"
+   ]
+  }
+ ],
+ "H": [
+  {
+   "w": "hálito",
+   "d": "Aliento que sale por la boca; también, soplo suave y apacible del aire.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "hirsuto",
+   "d": "Dicho del pelo, duro, áspero y tieso; también, dicho de una persona, de trato áspero.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "hierático",
+   "d": "De una solemnidad rígida e inexpresiva, como las figuras sagradas del arte antiguo.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "heterodoxo",
+   "d": "Que se aparta de la doctrina o de las ideas generalmente aceptadas en un ámbito.",
+   "lvl": 3,
+   "s": [
+    "heterodoxa"
+   ]
+  },
+  {
+   "w": "hipérbole",
+   "d": "Figura retórica que consiste en exagerar mucho lo que se dice, como en «te lo he dicho mil veces».",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "homilía",
+   "d": "Sermón con el que el sacerdote explica a los fieles las lecturas durante la misa.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "halagüeño",
+   "d": "Que promete algo bueno o favorable, como unas perspectivas esperanzadoras.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "horadar",
+   "d": "Agujerear algo atravesándolo de parte a parte, como hace el agua con la roca.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "hagiografía",
+   "d": "Historia de la vida de los santos; también, biografía que elogia en exceso a su protagonista.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "hebdomadario",
+   "d": "Semanal; también, periódico o revista que se publica una vez cada semana.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "heteróclito",
+   "d": "Irregular, raro y extravagante, que se aparta de las reglas o de lo habitual.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "hipocorístico",
+   "d": "Nombre cariñoso o abreviado que se usa en lugar del original, como Pepe por José o Lola por Dolores.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "hornacina",
+   "d": "Hueco en forma de arco abierto en un muro, donde se coloca una estatua o un jarrón.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "hurí",
+   "d": "Cada una de las bellísimas mujeres que, según la tradición musulmana, acompañan a los bienaventurados en el paraíso.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "himeneo",
+   "d": "Boda o casamiento; también, poema compuesto para celebrar unas bodas.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "horrísono",
+   "d": "Dicho de un ruido, que por lo estridente y terrible causa horror y espanto al oírlo.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "hiperbóreo",
+   "d": "Propio de las regiones situadas muy al norte, próximas al polo ártico.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "hablilla",
+   "d": "Rumor o cuento sin fundamento que corre de boca en boca entre la gente.",
+   "lvl": 4,
+   "s": [
+    "habladuría"
+   ]
+  }
+ ],
+ "I": [
+  {
+   "w": "ímprobo",
+   "d": "Dicho de un trabajo o un esfuerzo, excesivo, agotador y continuado.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "inveterado",
+   "d": "Antiguo y muy arraigado, como una costumbre o un vicio que viene de muy lejos.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "iconoclasta",
+   "d": "Que rechaza y ataca los valores, normas o tradiciones establecidos.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "ignominia",
+   "d": "Afrenta pública que deshonra y cubre de vergüenza a quien la sufre.",
+   "lvl": 3,
+   "s": [
+    "infamia"
+   ]
+  },
+  {
+   "w": "impoluto",
+   "d": "Limpio y sin mancha alguna; también, de conducta intachable.",
+   "lvl": 3,
+   "s": [
+    "inmaculado"
+   ]
+  },
+  {
+   "w": "indeleble",
+   "d": "Que no se puede borrar ni quitar, como una tinta o un recuerdo que perdura.",
+   "lvl": 3,
+   "s": [
+    "imborrable"
+   ]
+  },
+  {
+   "w": "inquina",
+   "d": "Aversión, antipatía o mala voluntad que se le tiene a alguien.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "intempestivo",
+   "d": "Que sucede fuera del momento oportuno o a una hora poco adecuada.",
+   "lvl": 3,
+   "s": [
+    "inoportuno"
+   ]
+  },
+  {
+   "w": "ínclito",
+   "d": "Ilustre, esclarecido y digno de la mayor admiración por sus méritos.",
+   "lvl": 4,
+   "s": [
+    "ilustre",
+    "insigne"
+   ]
+  },
+  {
+   "w": "incuria",
+   "d": "Falta de cuidado; negligencia y dejadez en lo que uno tiene a su cargo.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "inmarcesible",
+   "d": "Que no se puede marchitar; que conserva siempre su lozanía o su gloria.",
+   "lvl": 4,
+   "s": [
+    "inmarchitable"
+   ]
+  },
+  {
+   "w": "inopinado",
+   "d": "Que sucede sin que nadie lo haya previsto ni pensado.",
+   "lvl": 4,
+   "s": [
+    "inesperado",
+    "imprevisto"
+   ]
+  },
+  {
+   "w": "intonso",
+   "d": "Que tiene el pelo sin cortar; también, en sentido figurado, ignorante e inculto.",
+   "lvl": 4,
+   "s": [
+    "intonsa"
+   ]
+  },
+  {
+   "w": "intríngulis",
+   "d": "Intención oculta o razón solapada que se esconde tras algo; también, dificultad o nudo de un asunto.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "ignaro",
+   "d": "Que no tiene noticia de las cosas; falto de conocimientos.",
+   "lvl": 4,
+   "s": [
+    "ignara",
+    "ignorante"
+   ]
+  },
+  {
+   "w": "interfecto",
+   "d": "Persona muerta de forma violenta, víctima de un delito; coloquialmente, persona de la que se está hablando.",
+   "lvl": 4,
+   "s": [
+    "interfecta"
+   ]
+  },
+  {
+   "w": "iridiscente",
+   "d": "Que refleja los colores del arcoíris, como una pompa de jabón o una mancha de aceite.",
+   "lvl": 4,
+   "s": [
+    "irisado"
+   ]
+  },
+  {
+   "w": "inane",
+   "d": "Vano, fútil y sin sustancia, como una charla que no conduce a nada.",
+   "lvl": 4,
+   "s": []
+  }
+ ],
+ "J": [
+  {
+   "w": "jaculatoria",
+   "d": "Oración breve y fervorosa que se repite a modo de invocación.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "jaez",
+   "d": "Cualidad o índole de alguien o algo, normalmente en tono despectivo; también, adorno de las caballerías.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "jabato",
+   "d": "Cría del jabalí; también, persona joven valiente y atrevida.",
+   "lvl": 3,
+   "s": [
+    "jabata"
+   ]
+  },
+  {
+   "w": "jubileo",
+   "d": "Indulgencia plenaria que concede el Papa; también, celebración por un aniversario importante.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "jumento",
+   "d": "Asno o burro, sobre todo el que se emplea como animal de carga.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "jubón",
+   "d": "Prenda antigua y ajustada que cubría el cuerpo desde los hombros hasta la cintura.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "jalonar",
+   "d": "Marcar un terreno con estacas o varas; también, señalar los hitos de una trayectoria.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "jurisconsulto",
+   "d": "Experto en derecho que se dedica a estudiarlo y a resolver consultas legales.",
+   "lvl": 3,
+   "s": [
+    "jurista",
+    "jurisperito"
+   ]
+  },
+  {
+   "w": "jeremiada",
+   "d": "Lamentación o queja exagerada y llorosa por algún mal.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "jacarandoso",
+   "d": "Alegre, desenvuelto y lleno de gracia y garbo al moverse.",
+   "lvl": 4,
+   "s": [
+    "jacarandosa"
+   ]
+  },
+  {
+   "w": "jayán",
+   "d": "Persona de gran estatura, robusta y de muchísima fuerza.",
+   "lvl": 4,
+   "s": [
+    "jayana"
+   ]
+  },
+  {
+   "w": "jeribeque",
+   "d": "Guiño, mueca o contorsión exagerada de la cara; se usa sobre todo en plural.",
+   "lvl": 4,
+   "s": [
+    "jeribeques"
+   ]
+  },
+  {
+   "w": "jícara",
+   "d": "Taza pequeña, normalmente de loza, que se usa para tomar chocolate.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "jofaina",
+   "d": "Recipiente ancho y poco hondo que se usaba para lavarse la cara y las manos.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "justiprecio",
+   "d": "Tasación o valoración justa de algo, sobre todo de un bien que se expropia.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "jipío",
+   "d": "Quejido o lamento que se intercala en el cante flamenco.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "jeme",
+   "d": "Distancia que hay entre la punta del pulgar y la del índice con la mano todo lo abierta posible.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "jabardillo",
+   "d": "Bandada ruidosa de insectos o pájaros que forman remolinos; también, remolino de gente bulliciosa.",
+   "lvl": 4,
+   "s": []
+  }
+ ]
+}

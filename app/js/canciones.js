@@ -1,12 +1,13 @@
-// Prueba 1 · La canción: suenan 15 s, se para con el botón gigante y se intenta adivinar.
+// Prueba 1 · La canción: suenan 15 s (del 0:30 al 0:45), se para con el botón gigante y se intenta adivinar.
 import { h, mount, confirmModal, toast, keepAwake, vibrate } from './ui.js';
-import { state, addPoint, pickFresh, playerName } from './store.js';
+import { state, save, addPoint, pickFresh, playerName } from './store.js';
 import { loadCatalog, clipURL, revoke } from './songs.js';
 import { sfx, unlockAudio, MUTED } from './sfx.js';
 import { checkSong } from './text.js';
 import { nextButton, testHead, go } from './nav.js';
 
 const RING_C = 2 * Math.PI * 47;
+export const MAX_SONGS = 9;
 
 export default function canciones(root) {
   const S = state.settings;
@@ -28,6 +29,8 @@ export default function canciones(root) {
   let source = 'server';
   let readyUrl = null;
   let readyFor = null;
+  let dotsEl = null;
+  let subEl = null;
 
   const later = (fn, ms) => { const id = setTimeout(() => alive && fn(), ms); timers.push(id); };
   const clearTimers = () => { timers.forEach(clearTimeout); timers = []; };
@@ -203,6 +206,48 @@ export default function canciones(root) {
     }
   }
 
+  /** Cambia cuántas canciones tiene la prueba (1–9) antes de empezar. Devuelve el número aplicado. */
+  function setCount(v) {
+    const n = Math.max(1, Math.min(MAX_SONGS, Math.round(Number(v)) || 1));
+    S.songsPerRound = n;
+    save();
+    const want = Math.min(n, pool.length);
+    if (want < picks.length) {
+      // las que sobran vuelven a estar disponibles para otra vez
+      const dropped = new Set(picks.slice(want).map((x) => x.id));
+      state.history.songs = (state.history.songs || []).filter((id) => !dropped.has(id));
+      picks = picks.slice(0, want);
+      save();
+    } else if (want > picks.length) {
+      const have = new Set(picks.map((x) => x.id));
+      picks = [...picks, ...pickFresh('songs', pool.filter((x) => !have.has(x.id)), want - picks.length, (x) => x.id)];
+    }
+    if (dotsEl) { const d = dots(); dotsEl.replaceWith(d); dotsEl = d; }
+    if (subEl) subEl.textContent = `Canción ${idx + 1} de ${picks.length}`;
+    return n;
+  }
+
+  function countPicker() {
+    const input = h('input', {
+      class: 'input count-input', type: 'number', inputmode: 'numeric', min: 1, max: MAX_SONGS,
+      value: picks.length, 'aria-label': 'Número de canciones',
+    });
+    input.addEventListener('input', () => {
+      if (input.value === '') return;
+      if (Number(input.value) > MAX_SONGS) input.value = MAX_SONGS; // si ponéis 10, se queda en 9
+      if (Number(input.value) >= 1) setCount(input.value);
+    });
+    input.addEventListener('change', () => { input.value = setCount(input.value); });
+    input.addEventListener('keydown', (e) => { if (e.key === 'Enter') input.blur(); });
+    const step = (d) => { input.value = setCount(Number(input.value || picks.length) + d); };
+    return h('div', { class: 'card', style: { display: 'grid', gap: '8px' } },
+      h('div', { class: 'label center' }, `¿Cuántas canciones? (máximo ${MAX_SONGS})`),
+      h('div', { class: 'row', style: { justifyContent: 'center' } },
+        h('button', { class: 'btn small', 'aria-label': 'Una menos', onclick: () => step(-1) }, '−'),
+        input,
+        h('button', { class: 'btn small', 'aria-label': 'Una más', onclick: () => step(1) }, '+')));
+  }
+
   function newRound() {
     picks = pickFresh('songs', pool, Math.min(S.songsPerRound, pool.length), (s) => s.id);
     idx = 0; results = [];
@@ -271,6 +316,8 @@ export default function canciones(root) {
 
   function draw() {
     ringFg = null;
+    dotsEl = null;
+    subEl = null;
     const head = testHead('Prueba 1', 'La canción');
     if (phase === 'loading') return mount(root, h('section', { class: 'screen' }, head, h('p', { class: 'sub' }, 'Cargando canciones…')));
     if (phase === 'nosongs') {
@@ -303,7 +350,9 @@ export default function canciones(root) {
     switch (phase) {
       case 'ready':
         stage = h('button', { class: 'big-round go', onclick: startSong }, h('span', null, 'EMPEZAR', h('small', null, 'Pulsa y prepárate')));
-        panel = h('p', { class: 'sub center' }, 'Cuando sepáis la canción, pulsad STOP.');
+        panel = h('div', { style: { display: 'grid', gap: '10px' } },
+          idx === 0 && !results.length && countPicker(),
+          h('p', { class: 'sub center' }, 'Cuando sepáis la canción, pulsad STOP.'));
         break;
       case 'countdown':
         stage = h('div', { class: 'big-round count' }, count);
@@ -341,7 +390,9 @@ export default function canciones(root) {
         stage = h('div');
     }
 
-    mount(root, h('section', { class: 'screen' }, head, dots(), sub, h('div', { class: 'stage' }, stage), panel));
+    dotsEl = dots();
+    subEl = sub;
+    mount(root, h('section', { class: 'screen' }, head, dotsEl, sub, h('div', { class: 'stage' }, stage), panel));
     if (ringFg && audio.duration) setRing(audio.ended ? 1 : audio.currentTime / audio.duration);
   }
 

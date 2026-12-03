@@ -1,7 +1,7 @@
 """Fusiona y valida el banco de palabras (tools/words/*.json) y lo copia a app/data/.
 
 Uso: python -I tools/build_words.py
-- rosco_*.json  -> app/data/rosco.json   {"letters": {"A": [{"w","d","lvl","s"}...]}}
+- rosco_*.json  -> app/data/rosco.json   {"letters": {"A": [{"w","d","lvl","s"}...]}}  (lvl 1 fácil, 2 normal, 3 difícil, 4 rarísima)
 - pistas.json   -> app/data/pistas.json
 - memoria.json  -> app/data/memoria.json
 Avisa de: regla de la letra, repetidas, respuesta dentro de la definición, conteos por nivel.
@@ -50,7 +50,7 @@ def main():
         exact, loose = load_freq()
     except FileNotFoundError:
         exact = loose = None  # sin lista de frecuencias: no se calculan rankings
-    ranks = {1: [], 2: [], 3: []}
+    ranks = {1: [], 2: [], 3: [], 4: []}
     for L in LETTERS:
         entries = letters.get(L, [])
         if not entries:
@@ -78,8 +78,12 @@ def main():
                 problems.append(f"{L}: '{w}' aparece en su definición: {e['d']}")
             r = rank(w, exact, loose) if exact is not None else None
             ranks.setdefault(e.get("lvl", 2), []).append(r or 60000)
-        counts = {lv: sum(1 for e in entries if e.get("lvl") == lv) for lv in (1, 2, 3)}
-        if counts[1] < 10 or counts[2] < 12 or counts[3] < 3:
+        bad_lvl = [e["w"] for e in entries if e.get("lvl") not in (1, 2, 3, 4)]
+        if bad_lvl:
+            problems.append(f"{L}: nivel no válido en {bad_lvl}")
+        counts = {lv: sum(1 for e in entries if e.get("lvl") == lv) for lv in (1, 2, 3, 4)}
+        # cada letra necesita al menos 2 de cada nivel (una por jugador) para cualquier dificultad
+        if min(counts.values()) < 2:
             problems.append(f"{L}: pocas palabras por nivel {counts}")
 
     os.makedirs(OUT, exist_ok=True)
@@ -103,7 +107,7 @@ def main():
 
     total = sum(len(v) for v in letters.values())
     print(f"Rosco: {total} palabras en {len(letters)} letras")
-    for lv, name in ((1, "fácil"), (2, "normal"), (3, "difícil")):
+    for lv, name in ((1, "fácil"), (2, "normal"), (3, "difícil"), (4, "rarísima")):
         rs = ranks.get(lv, [])
         if rs:
             print(f"  {name:8s}: {len(rs):4d} palabras · ranking de uso mediano {int(statistics.median(rs))}"

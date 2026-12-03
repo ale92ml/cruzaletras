@@ -157,3 +157,36 @@ export async function keepAwake(on) {
 }
 
 export function vibrate(pattern) { try { navigator.vibrate && navigator.vibrate(pattern); } catch { /* */ } }
+
+// ---- Exportar a JSON ----
+function jsonFile(name, obj) {
+  return new File([JSON.stringify(obj, null, 2)], name, { type: 'application/json' });
+}
+/** Descarga un objeto como archivo .json. */
+export function downloadJSON(name, obj) {
+  const url = URL.createObjectURL(jsonFile(name, obj));
+  const a = h('a', { href: url, download: name, style: { display: 'none' } });
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 5000);
+}
+/** ¿Se pueden compartir archivos (hoja de compartir del móvil)? */
+export function canShareFiles() {
+  try { return !!(navigator.canShare && navigator.canShare({ files: [jsonFile('x.json', {})] })); } catch { return false; }
+}
+/** Comparte el .json (WhatsApp, Drive, Archivos…). Si no se puede, lo descarga. */
+export async function shareJSON(name, obj) {
+  const file = jsonFile(name, obj);
+  if (canShareFiles()) {
+    try { await navigator.share({ files: [file], title: name }); return; } catch (e) { if (e && e.name === 'AbortError') return; }
+  }
+  downloadJSON(name, obj);
+}
+/** Botones «Descargar JSON» y «Compartir» para un objeto (o función que lo genera). */
+export function exportButtons(name, getObj) {
+  const get = () => (typeof getObj === 'function' ? getObj() : getObj);
+  return h('div', { class: 'row', style: { gap: '8px' } },
+    h('button', { class: 'btn ghost grow', onclick: () => { downloadJSON(name, get()); toast('JSON descargado', { cls: 'ok' }); } }, '⬇ Descargar JSON'),
+    canShareFiles() && h('button', { class: 'btn ghost grow', onclick: () => shareJSON(name, get()) }, '↗ Compartir'));
+}

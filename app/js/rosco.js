@@ -1,37 +1,75 @@
 // El rosco: dos jugadores, cada uno con su rosco A-Z y su reloj. Se cambia de turno al fallar o al pasar.
-import { h, mount, modal, Timer, toast, keepAwake, vibrate, fmtTime } from './ui.js';
-import { state, save, pickFresh, playerName, shuffle } from './store.js';
+import { h, mount, modal, Timer, toast, keepAwake, vibrate, fmtTime, exportButtons } from './ui.js';
+import { state, save, playerName, shuffle, inMatch, learnAnswer, learnedFor, addRepaso, undoRepaso } from './store.js';
 import { loadJSON } from './data.js';
 import { sfx, unlockAudio } from './sfx.js';
 import { checkWord, norm } from './text.js';
-import { nextButton, testHead } from './nav.js';
+import { go, nextButton, testHead } from './nav.js';
 
 export const LETTERS = 'ABCDEFGHIJLMNÑOPQRSTUVXYZ'.split('');
 const CONTAINS = new Set(['Ñ', 'Q', 'X', 'Y']);
-const LEVEL_NAME = { 1: 'Fácil', 2: 'Normal', 3: 'Difícil' };
-const MIX = [...Array(10).fill(1), ...Array(12).fill(2), ...Array(3).fill(3)];
+export const LEVEL_NAME = { 1: 'Fácil', 2: 'Normal', 3: 'Difícil', 4: 'Rarísima' };
+const LEVEL_PLURAL = ['fáciles', 'normales', 'difíciles', 'rarísimas'];
+const STATUS_NAME = { ok: 'acertada', ko: 'fallada', pending: 'sin responder' };
 
-function ruleText(L) { return CONTAINS.has(L) ? `Contiene la ${L}` : `Empieza por la ${L}`; }
+/** Dificultades: cuántas palabras de cada nivel [fácil, normal, difícil, rarísima] lleva cada rosco. */
+export const MODES = [
+  { key: 'muyfacil', name: 'Muy fácil', mix: [20, 5, 0, 0] },
+  { key: 'facil', name: 'Fácil', mix: [15, 10, 0, 0] },
+  { key: 'estandar', name: 'Estándar', mix: [10, 12, 3, 0] },
+  { key: 'dificil', name: 'Difícil', mix: [8, 7, 10, 0] },
+  { key: 'tryharder', name: 'Tryharder', mix: [0, 8, 15, 2] },
+  { key: 'concursante', name: 'Concursante', mix: [0, 5, 15, 5] },
+  { key: 'personalizado', name: 'Personalizado', mix: null },
+];
+export function modeOf(S) { return MODES.find((m) => m.key === S.roscoMode) || MODES[2]; }
+export function mixOf(S) { return modeOf(S).mix || S.roscoCustom; }
+export function mixText(mix) {
+  return mix.map((n, i) => (n ? `${n} ${LEVEL_PLURAL[i]}` : null)).filter(Boolean).join(' · ');
+}
+
+/** En Ñ/Q/X/Y se dice "Empieza por" si la palabra empieza por esa letra y "Contiene" si la lleva dentro. */
+function startsWith(L, word) { return norm(word).startsWith(norm(L)); }
+function ruleText(L, word) {
+  return CONTAINS.has(L) && !startsWith(L, word) ? `Contiene la ${L}` : `Empieza por la ${L}`;
+}
+/** Respuestas válidas: la palabra, sus sinónimos (que cumplan lo que dice la pista) y las dadas por buenas antes. */
+function validAnswers(l) {
+  const strict = !CONTAINS.has(l.L) || startsWith(l.L, l.e.w);
+  const syn = (l.e.s || []).filter((x) => !strict || startsWith(l.L, x));
+  return [l.e.w, ...syn, ...learnedFor(l.e.w)];
+}
 function aciertos(n) { return n === 1 ? '1 acierto' : `${n} aciertos`; }
 
+const pickOne = (arr) => arr[Math.floor(Math.random() * arr.length)];
+/** Niveles a probar si una letra no tiene palabras del nivel pedido: el más cercano (y antes el más fácil). */
+const nearLevels = (lvl) => [1, 2, 3, 4].sort((a, b) => Math.abs(a - lvl) - Math.abs(b - lvl) || a - b);
+
 /** Monta los dos roscos sin repetir palabras entre ellos ni con partidas anteriores. */
-function buildRoscos(data) {
+function buildRoscos(data, mix) {
   const used = new Set();
   let hist = new Set(state.history.rosco || []);
+  const levels = mix.flatMap((n, i) => Array(n).fill(i + 1));
   const roscos = [0, 1].map(() => {
-    const lv = shuffle(MIX);
+    const lv = shuffle(levels);
     return LETTERS.map((L, i) => {
       const pool = data.letters[L] || [];
-      let c = pool.filter((e) => e.lvl === lv[i] && !used.has(e.w) && !hist.has(e.w));
-      if (!c.length) {
-        // agotadas las de este nivel en esta letra: se "olvidan" para que puedan volver a salir
-        const lvlWords = new Set(pool.filter((e) => e.lvl === lv[i]).map((e) => e.w));
-        state.history.rosco = (state.history.rosco || []).filter((w) => !lvlWords.has(w));
-        hist = new Set(state.history.rosco);
-        c = pool.filter((e) => e.lvl === lv[i] && !used.has(e.w));
+      let e = null;
+      for (const want of nearLevels(lv[i] || 2)) {
+        const all = pool.filter((x) => x.lvl === want && !used.has(x.w));
+        if (!all.length) continue;
+        let c = all.filter((x) => !hist.has(x.w));
+        if (!c.length) {
+          // agotadas las de este nivel en esta letra: se "olvidan" para que puedan volver a salir
+          const lvlWords = new Set(all.map((x) => x.w));
+          state.history.rosco = (state.history.rosco || []).filter((w) => !lvlWords.has(w));
+          hist = new Set(state.history.rosco);
+          c = all;
+        }
+        e = pickOne(c);
+        break;
       }
-      if (!c.length) c = pool.filter((e) => !used.has(e.w));
-      const e = c[Math.floor(Math.random() * c.length)];
+      if (!e) e = pickOne(pool);
       used.add(e.w);
       return { L, e, status: 'pending', answer: '' };
     });
@@ -48,9 +86,14 @@ export default function rosco(root) {
   let errMsg = '';
   let P = [];
   let cp = 0;
-  let starter = state.scores[1] < state.scores[0] ? 1 : 0;
+  const match = inMatch('rosco');
+  const earned = (p) => (state.scores[p] || 0) * S.bonusPerPoint + (state.extra[p] || 0);
+  let starter = match && earned(1) < earned(0) ? 1 : 0;
   let alive = true;
   let viewTab = 0;
+  let viewAll = true; // final: todas las palabras o solo las falladas y sin responder
+  let playedMix = null;
+  let playedMode = '';
   let closeModal = null;
   const refs = {};
 
@@ -61,7 +104,8 @@ export default function rosco(root) {
     draw();
   }).catch((e) => { errMsg = e.message; phase = 'error'; draw(); });
 
-  const secondsFor = (p) => S.roscoSeconds + (state.scores[p] || 0) * S.bonusPerPoint;
+  // Partida completa: base + puntos + segundos de memoria. Rosco suelto: tiempo fijo, sin puntuación.
+  const secondsFor = (p) => (match ? S.roscoSeconds + earned(p) : S.roscoSoloSeconds);
   const okCount = (p) => P[p].letters.filter((l) => l.status === 'ok').length;
   const koCount = (p) => P[p].letters.filter((l) => l.status === 'ko').length;
   const pendCount = (p) => P[p].letters.filter((l) => l.status === 'pending').length;
@@ -80,7 +124,9 @@ export default function rosco(root) {
   // ---------- flujo ----------
   function startGame() {
     unlockAudio();
-    const roscos = buildRoscos(data);
+    playedMix = mixOf(S).slice();
+    playedMode = modeOf(S).name;
+    const roscos = buildRoscos(data, playedMix);
     P = [0, 1].map((p) => ({
       letters: roscos[p],
       idx: 0,
@@ -111,7 +157,7 @@ export default function rosco(root) {
     const value = refs.input.value;
     if (!value.trim()) { refs.input.focus(); return; }
     const l = cur();
-    const r = checkWord(value, [l.e.w, ...(l.e.s || [])]);
+    const r = checkWord(value, validAnswers(l));
     l.answer = value.trim();
     refs.input.value = '';
     if (r.ok) {
@@ -149,14 +195,21 @@ export default function rosco(root) {
     closeModal = modal({
       title: '✗ Fallo',
       body: h('div', { style: { display: 'grid', gap: '8px' } },
-        h('div', { class: 'label' }, `Era (${ruleText(l.L).toLowerCase()})`),
+        h('div', { class: 'label' }, `Era (${ruleText(l.L, l.e.w).toLowerCase()})`),
         h('div', { style: { fontSize: '30px', fontWeight: 900, color: 'var(--yellow)', textTransform: 'uppercase' } }, l.e.w),
         l.e.s && l.e.s.length ? h('div', { class: 'sub' }, `También valía: ${l.e.s.join(', ')}`) : null,
         h('div', { class: 'sub' }, `Tu respuesta: «${l.answer}»`)),
       buttons: [
         {
           label: 'Dar por buena', cls: 'ghost',
-          onClick: () => { closeModal = null; l.status = 'ok'; sfx.ok(); P[cp].timer.resume(); advanceSame(); },
+          onClick: () => {
+            closeModal = null;
+            l.status = 'ok';
+            learnAnswer(l.e.w, l.answer); // la próxima vez ya se aceptará sola
+            sfx.ok();
+            P[cp].timer.resume();
+            advanceSame();
+          },
         },
         {
           label: 'Continuar', cls: 'primary',
@@ -209,6 +262,9 @@ export default function rosco(root) {
 
   function end() {
     P.forEach((x) => x.timer.stop());
+    // las falladas y sin responder van a la lista de repaso
+    // (al revés para que en «Recientes» queden en orden: J1 de la A a la Z y luego J2)
+    P.slice().reverse().forEach((x) => x.letters.slice().reverse().forEach((l) => { if (l.status !== 'ok') addRepaso(l, true); }));
     phase = 'end';
     viewTab = 0;
     keepAwake(false);
@@ -269,11 +325,38 @@ export default function rosco(root) {
     if (refs.pl) refs.pl.forEach((x, p) => { x.ok.textContent = `✓ ${okCount(p)}`; x.ko.textContent = `✗ ${koCount(p)}`; });
     if (refs.rule) {
       refs.rule.replaceChildren(
-        h('span', null, ruleText(l.L)),
+        h('span', null, ruleText(l.L, l.e.w)),
         h('span', { class: `lvl l${l.e.lvl}` }, LEVEL_NAME[l.e.lvl] || ''));
       refs.def.textContent = l.e.d;
     }
     paintClock();
+  }
+
+  /** Todo el rosco (los dos jugadores) con significados, para guardarlo como JSON. */
+  function roscoExport() {
+    return {
+      app: 'CruzaLetras',
+      tipo: 'rosco',
+      fecha: new Date().toISOString(),
+      dificultad: playedMode,
+      mezcla: mixText(playedMix),
+      jugadores: [0, 1].map((p) => ({
+        nombre: playerName(p),
+        aciertos: okCount(p),
+        fallos: koCount(p),
+        sinResponder: pendCount(p),
+        palabras: P[p].letters.map((l) => ({
+          letra: l.L,
+          pista: ruleText(l.L, l.e.w),
+          palabra: l.e.w,
+          significado: l.e.d,
+          nivel: LEVEL_NAME[l.e.lvl],
+          otrasValidas: l.e.s || [],
+          resultado: STATUS_NAME[l.status],
+          respuesta: l.answer || null,
+        })),
+      })),
+    };
   }
 
   function draw() {
@@ -288,17 +371,48 @@ export default function rosco(root) {
         class: `btn j${p + 1} ${starter === p ? 'on' : ''}`, onclick: () => { starter = p; paintPick(); },
       }, playerName(p))));
       paintPick();
+      const startBtn = h('button', { class: 'btn green big block', onclick: startGame }, 'Empezar el rosco');
+      const modeBox = h('div', { style: { display: 'grid', gap: '10px' } });
+      const paintModes = () => {
+        const m = modeOf(S);
+        const custom = m.key === 'personalizado';
+        const sum = S.roscoCustom.reduce((a, b) => a + b, 0);
+        const total = LETTERS.length;
+        modeBox.replaceChildren(
+          h('div', { class: 'modes' }, MODES.map((x) => h('button', {
+            class: `btn small ${x.key === m.key ? 'on' : ''}`,
+            onclick: () => { S.roscoMode = x.key; save(); paintModes(); },
+          }, x.name))),
+          custom
+            ? h('div', { class: 'custom-mix' },
+              LEVEL_PLURAL.map((name, i) => h('div', { class: 'row' },
+                h('span', { class: `grow lvl-name l${i + 1}` }, name[0].toUpperCase() + name.slice(1)),
+                h('button', { class: 'btn small', onclick: () => { S.roscoCustom[i] = Math.max(0, S.roscoCustom[i] - 1); save(); paintModes(); } }, '−'),
+                h('b', { class: 'val' }, S.roscoCustom[i]),
+                h('button', { class: 'btn small', onclick: () => { S.roscoCustom[i] = Math.min(total, S.roscoCustom[i] + 1); save(); paintModes(); } }, '+'))),
+              h('div', { class: `sub center ${sum === total ? '' : 'msg-ko'}` },
+                sum === total ? `Total: ${sum} letras ✓` : `Total: ${sum} de ${total} · ${sum < total ? `faltan ${total - sum}` : `sobran ${sum - total}`}`))
+            : h('div', { class: 'sub center' }, mixText(m.mix)));
+        startBtn.disabled = custom && sum !== total;
+      };
+      paintModes();
       return mount(root, h('section', { class: 'screen' }, head,
         h('p', { class: 'sub' }, 'Cada uno tiene su rosco y su reloj. Si aciertas, sigues; si fallas o pasas, le toca al otro. Las palabras con tilde o con alguna errata también valen.'),
         h('div', { class: 'card', style: { display: 'grid', gap: '10px' } },
+          h('div', { class: 'label' }, 'Dificultad'),
+          modeBox),
+        h('div', { class: 'card', style: { display: 'grid', gap: '10px' } },
           h('div', { class: 'label' }, 'Tiempo de cada uno'),
-          [0, 1].map((p) => h('div', { class: 'row' },
+          [0, 1].map((p) => h('div', { class: 'row wrap' },
             h('b', { class: 'grow', style: { color: `var(--j${p + 1})` } }, playerName(p)),
-            h('span', { class: 'sub' }, `${S.roscoSeconds} s + ${state.scores[p] || 0} pts × ${S.bonusPerPoint} s =`),
+            h('span', { class: 'sub' }, match
+              ? `${S.roscoSeconds} s + ${state.scores[p] || 0} ${(state.scores[p] || 0) === 1 ? 'punto' : 'puntos'} × ${S.bonusPerPoint} s${state.extra[p] ? ` + ${state.extra[p]} s memoria` : ''} =`
+              : 'Rosco suelto:'),
             h('b', { style: { fontSize: '20px' } }, fmtTime(secondsFor(p))))),
+          !match && h('div', { class: 'sub' }, 'Jugado desde el inicio no cuenta la puntuación de las pruebas.'),
           h('div', { class: 'label', style: { marginTop: '6px' } }, '¿Quién empieza?'),
           pick),
-        h('button', { class: 'btn green big block', onclick: startGame }, 'Empezar el rosco')));
+        startBtn));
     }
 
     if (phase === 'turn') {
@@ -337,16 +451,31 @@ export default function rosco(root) {
       let winner = null;
       if (a0 !== a1) winner = a0 > a1 ? 0 : 1;
       else if (b0 !== b1) winner = b0 > b1 ? 0 : 1;
-      const table = h('div', { class: 'res-table' }, P[viewTab].letters.map((l) => h('div', { class: 'res-row' },
+      const rows = P[viewTab].letters.filter((l) => viewAll || l.status !== 'ok');
+      const table = h('div', { class: 'res-table' }, rows.length ? rows.map((l) => h('div', { class: 'res-row' },
         h('button', {
           class: `L ${l.status === 'pending' ? '' : l.status}`,
           'aria-label': `Corregir letra ${l.L}`,
-          onclick: () => { l.status = l.status === 'ok' ? 'ko' : l.status === 'ko' ? 'pending' : 'ok'; draw(); },
+          onclick: () => {
+            const prev = l.status;
+            l.status = prev === 'ok' ? 'ko' : prev === 'ko' ? 'pending' : 'ok';
+            if (l.status === 'ok') {
+              if (l.answer) learnAnswer(l.e.w, l.answer);
+              undoRepaso(l.e.w, l.L);
+            } else addRepaso(l, prev === 'ok');
+            draw();
+          },
         }, l.L),
         h('div', { class: 'x' },
-          h('b', null, l.e.w), l.e.s && l.e.s.length ? h('span', { class: 'sub' }, ` (${l.e.s.join(', ')})`) : null,
-          h('div', { class: 'd' }, `${ruleText(l.L)} · ${LEVEL_NAME[l.e.lvl]}: ${l.e.d}`),
-          l.answer && h('div', { class: 'a' }, `Respuesta: «${l.answer}»`)))));
+          h('div', { class: 'row', style: { gap: '6px', alignItems: 'baseline', flexWrap: 'wrap' } },
+            h('b', null, l.e.w),
+            h('span', { class: `st ${l.status}` }, STATUS_NAME[l.status]),
+            h('span', { class: `lvl-name l${l.e.lvl}` }, LEVEL_NAME[l.e.lvl])),
+          l.e.s && l.e.s.length ? h('div', { class: 'sub' }, `También valía: ${l.e.s.join(', ')}`) : null,
+          h('div', { class: 'd' }, `${ruleText(l.L, l.e.w)}: ${l.e.d}`),
+          l.answer && h('div', { class: 'a' }, `Respuesta: «${l.answer}»`))))
+        : h('div', { class: 'sub center' }, '¡Todas acertadas!'));
+      const stamp = new Date().toISOString().slice(0, 16).replace('T', '_').replace(':', '-');
       return mount(root, h('section', { class: 'screen' }, head,
         h('div', { class: 'winner', style: { color: winner == null ? 'var(--yellow)' : `var(--j${winner + 1})` } },
           winner == null ? '¡Empate!' : `¡Gana ${playerName(winner)}!`),
@@ -354,11 +483,19 @@ export default function rosco(root) {
           h('div', { class: 'who' }, playerName(p)),
           h('div', { class: 'pts' }, okCount(p)),
           h('div', { class: 'sub' }, `${koCount(p)} ${koCount(p) === 1 ? 'fallo' : 'fallos'} · ${pendCount(p)} sin responder`)))),
+        h('div', { class: 'sub center' }, `Dificultad: ${playedMode} (${mixText(playedMix)})`),
         h('div', { class: 'tabs' }, [0, 1].map((p) => h('button', {
           class: `btn small j${p + 1} ${viewTab === p ? 'on' : ''}`, onclick: () => { viewTab = p; draw(); },
         }, `Rosco de ${playerName(p)}`))),
+        h('div', { class: 'tabs' },
+          h('button', { class: `btn small ${viewAll ? 'on' : ''}`, onclick: () => { viewAll = true; draw(); } }, 'Todas'),
+          h('button', { class: `btn small ${viewAll ? '' : 'on'}`, onclick: () => { viewAll = false; draw(); } },
+            `Falladas y sin responder (${P[viewTab].letters.filter((l) => l.status !== 'ok').length})`)),
         h('div', { class: 'sub' }, 'Toca una letra para corregirla (✓ → ✗ → sin responder).'),
         table,
+        h('div', { class: 'label', style: { marginTop: '6px' } }, 'Guardar este rosco'),
+        exportButtons(`rosco_${stamp}.json`, roscoExport),
+        h('button', { class: 'btn ghost block', onclick: () => go('repaso') }, `📚 Palabras para repasar (${state.repaso.length})`),
         nextButton('rosco'),
         h('button', { class: 'btn ghost block', onclick: () => { phase = 'setup'; draw(); } }, 'Otro rosco')));
     }

@@ -1,0 +1,637 @@
+{
+ "P": [
+  {
+   "w": "pertinaz",
+   "d": "Obstinado y terco en mantener una opinión o una conducta; también, muy duradero o persistente, como una sequía.",
+   "lvl": 3,
+   "s": [
+    "porfiado"
+   ]
+  },
+  {
+   "w": "prístino",
+   "d": "Primero, original; se aplica sobre todo a lo que mantiene sin alteración el estado o la pureza de sus orígenes.",
+   "lvl": 3,
+   "s": [
+    "prístina",
+    "primigenio",
+    "primigenia"
+   ]
+  },
+  {
+   "w": "pletórico",
+   "d": "Rebosante o muy lleno de algo positivo, como alegría, salud, fuerza o entusiasmo.",
+   "lvl": 3,
+   "s": [
+    "pletórica"
+   ]
+  },
+  {
+   "w": "proclive",
+   "d": "Que tiene inclinación o tendencia hacia algo, frecuentemente hacia lo que se considera malo.",
+   "lvl": 3,
+   "s": [
+    "propenso",
+    "propensa"
+   ]
+  },
+  {
+   "w": "perentorio",
+   "d": "Urgente, que no admite demora; dicho de un plazo, el último e improrrogable que se concede.",
+   "lvl": 3,
+   "s": [
+    "perentoria"
+   ]
+  },
+  {
+   "w": "pírrico",
+   "d": "Dicho de un triunfo: obtenido con tanto daño para el vencedor que casi equivale a una derrota.",
+   "lvl": 3,
+   "s": [
+    "pírrica"
+   ]
+  },
+  {
+   "w": "pundonor",
+   "d": "Sentimiento de la propia dignidad que lleva a alguien a cumplir con su deber y a quedar bien ante los demás.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "prurito",
+   "d": "Deseo persistente, a veces excesivo, de hacer algo de la mejor manera posible; en medicina, comezón o picor.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "prosapia",
+   "d": "Ascendencia o linaje de una persona, especialmente cuando es ilustre o de rancio abolengo.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "pábulo",
+   "d": "Pasto o sustento que mantiene algo; «dar ...» es ofrecer motivo para que se extienda un rumor o una sospecha.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "piélago",
+   "d": "Parte del mar muy alejada de la costa; en lenguaje literario, el mar en general.",
+   "lvl": 4,
+   "s": [
+    "ponto"
+   ]
+  },
+  {
+   "w": "pingüe",
+   "d": "Abundante y copioso; se dice sobre todo de los beneficios, las ganancias o las rentas.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "pergeñar",
+   "d": "Idear y disponer algo con mayor o menor destreza, como un plan, una trama o un escrito hecho deprisa.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "petimetre",
+   "d": "Joven excesivamente preocupado por vestir a la moda y por cuidar su aspecto.",
+   "lvl": 4,
+   "s": [
+    "petimetra",
+    "pisaverde"
+   ]
+  },
+  {
+   "w": "pitanza",
+   "d": "Ración de comida que se distribuye a alguien; coloquialmente, el alimento de cada día.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "proceloso",
+   "d": "Tempestuoso, agitado por las borrascas; se dice sobre todo del mar.",
+   "lvl": 4,
+   "s": [
+    "procelosa"
+   ]
+  },
+  {
+   "w": "pudibundo",
+   "d": "Que se escandaliza en exceso, con afectación, ante lo relacionado con el sexo o el cuerpo.",
+   "lvl": 4,
+   "s": [
+    "pudibunda",
+    "pacato",
+    "pacata"
+   ]
+  },
+  {
+   "w": "pejiguera",
+   "d": "Cosa que, sin aportar apenas provecho, causa molestias, dificultades y complicaciones.",
+   "lvl": 4,
+   "s": []
+  }
+ ],
+ "Q": [
+  {
+   "w": "querencia",
+   "d": "Inclinación de personas y animales a volver al lugar donde se criaron o al que suelen acudir; ese mismo lugar.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "quebranto",
+   "d": "Gran pérdida o daño, sobre todo económico; también, aflicción o dolor profundo.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "quijotesco",
+   "d": "Que actúa con idealismo desmedido, defendiendo causas nobles aunque sean imposibles, a la manera del hidalgo cervantino.",
+   "lvl": 3,
+   "s": [
+    "quijotesca",
+    "quijote"
+   ]
+  },
+  {
+   "w": "quórum",
+   "d": "Número mínimo de miembros presentes que se exige para que una asamblea pueda tomar acuerdos válidos.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "esquilmar",
+   "d": "Agotar una fuente de riqueza explotándola en exceso; también, empobrecer a alguien sacándole su dinero.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "exequias",
+   "d": "Honras fúnebres que se celebran en memoria de un difunto.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "disquisición",
+   "d": "Examen detenido de un asunto; también, reflexión o comentario innecesario que se aparta del tema principal.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "triquiñuela",
+   "d": "Artimaña o truco ingenioso para conseguir algo o para eludir una obligación.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "quídam",
+   "d": "Individuo indeterminado, alguien cuyo nombre se ignora o se calla; también, persona insignificante.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "quincalla",
+   "d": "Conjunto de objetos de metal de poco valor, como dedales, tijeras o bisutería barata.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "quisicosa",
+   "d": "Enigma o pregunta muy difícil de averiguar que alguien plantea a otro para que lo resuelva.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "quepis",
+   "d": "Gorra militar ligeramente cónica, con visera horizontal, típica de algunos ejércitos.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "quevedos",
+   "d": "Anteojos de montura circular que se sujetan solo sobre la nariz, sin patillas.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "aquiescencia",
+   "d": "Consentimiento o conformidad que alguien da, a veces de forma tácita, a lo que otro propone.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "zaquizamí",
+   "d": "Desván de una casa; también, cuarto pequeño, incómodo y poco limpio.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "pasquín",
+   "d": "Escrito anónimo y satírico que se fija en un lugar público contra el Gobierno o contra alguien.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "alboroque",
+   "d": "Agasajo o convite que ofrecen comprador o vendedor a quienes intervienen en una venta al cerrarla.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "aquilón",
+   "d": "Viento que sopla del norte; en lenguaje poético, también el polo ártico.",
+   "lvl": 4,
+   "s": []
+  }
+ ],
+ "R": [
+  {
+   "w": "refractario",
+   "d": "Que se opone con obstinación a aceptar una idea, una norma o una costumbre; dicho de un material, que resiste el fuego.",
+   "lvl": 3,
+   "s": [
+    "refractaria",
+    "reacio",
+    "reacia"
+   ]
+  },
+  {
+   "w": "remilgado",
+   "d": "Que muestra una delicadeza o un escrúpulo exagerados y afectados en sus gestos, gustos y modales.",
+   "lvl": 3,
+   "s": [
+    "remilgada"
+   ]
+  },
+  {
+   "w": "redomado",
+   "d": "Muy astuto y cauteloso; también, que posee en grado sumo una cualidad negativa, como un pícaro o un mentiroso.",
+   "lvl": 3,
+   "s": [
+    "redomada"
+   ]
+  },
+  {
+   "w": "rémora",
+   "d": "Obstáculo o carga que frena o retrasa el avance de algo; también, pez que se adhiere a otros mayores.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "retahíla",
+   "d": "Serie larga de cosas que se suceden una tras otra, sobre todo palabras, insultos o quejas.",
+   "lvl": 3,
+   "s": [
+    "ristra"
+   ]
+  },
+  {
+   "w": "rescoldo",
+   "d": "Brasa menuda que se conserva bajo la ceniza; también, resto de un sentimiento que aún perdura.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "raigambre",
+   "d": "Conjunto de antecedentes, tradiciones o vínculos que dan firmeza y estabilidad a algo, como una costumbre muy asentada.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "retintín",
+   "d": "Tonillo irónico y malicioso con que se dice algo para molestar o zaherir a alguien.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "réspice",
+   "d": "Contestación seca y desabrida, a menudo en tono de reproche, que se da a alguien de mala gana.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "rozagante",
+   "d": "Vistoso y de mucha apariencia; también, ufano y satisfecho de sí mismo.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "rimero",
+   "d": "Montón de cosas colocadas unas encima de otras, como libros o papeles.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "relapso",
+   "d": "Que vuelve a caer en un pecado del que ya había hecho penitencia o en una herejía que había abjurado.",
+   "lvl": 4,
+   "s": [
+    "relapsa",
+    "reincidente"
+   ]
+  },
+  {
+   "w": "remedo",
+   "d": "Imitación de algo, sobre todo cuando es imperfecta, torpe o burlesca.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "redivivo",
+   "d": "Que parece haber vuelto de entre los muertos; se dice de quien recuerda vivamente a otro ya fallecido.",
+   "lvl": 4,
+   "s": [
+    "rediviva",
+    "resucitado",
+    "resucitada"
+   ]
+  },
+  {
+   "w": "ringorrango",
+   "d": "Adorno superfluo y extravagante; también, rasgo de pluma exagerado e inútil. Se usa más en plural.",
+   "lvl": 4,
+   "s": [
+    "ringorrangos"
+   ]
+  },
+  {
+   "w": "ripio",
+   "d": "Palabra superflua que se emplea solo para completar un verso o conseguir la rima; también, cascote de relleno.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "rebatiña",
+   "d": "Acción de recoger deprisa algo que muchos se disputan, como monedas arrojadas al aire; «andar a la ...».",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "recental",
+   "d": "Dicho de un cordero o de un ternero: que todavía mama y no ha empezado a pastar.",
+   "lvl": 4,
+   "s": []
+  }
+ ],
+ "S": [
+  {
+   "w": "sofisma",
+   "d": "Razonamiento aparentemente válido con que se pretende defender algo falso o inducir a error.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "sinecura",
+   "d": "Empleo o cargo bien retribuido que exige muy poco o ningún trabajo.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "solaz",
+   "d": "Placer, esparcimiento o alivio del cuerpo o del espíritu tras el trabajo o las penas.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "somero",
+   "d": "Ligero y superficial, hecho sin entrar en detalles ni profundizar.",
+   "lvl": 3,
+   "s": [
+    "somera"
+   ]
+  },
+  {
+   "w": "sortilegio",
+   "d": "Adivinación que se hace con artes supersticiosas; también, hechizo o acción realizada por arte de magia.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "subterfugio",
+   "d": "Excusa o recurso hábil que se emplea para eludir una dificultad o una obligación.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "supino",
+   "d": "Dicho de la ignorancia o la necedad: enorme e imperdonable; también, tendido boca arriba.",
+   "lvl": 3,
+   "s": [
+    "supina"
+   ]
+  },
+  {
+   "w": "soliviantar",
+   "d": "Incitar a alguien a adoptar una actitud rebelde u hostil; también, inquietar o irritar.",
+   "lvl": 3,
+   "s": [
+    "sublevar"
+   ]
+  },
+  {
+   "w": "sevicia",
+   "d": "Crueldad excesiva; trato cruel e inhumano que se da a alguien.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "sicofanta",
+   "d": "Calumniador o delator que acusa falsamente a otros; también, adulador servil.",
+   "lvl": 4,
+   "s": [
+    "sicofante"
+   ]
+  },
+  {
+   "w": "socaire",
+   "d": "Abrigo o resguardo que ofrece algo frente al viento; «al ...» significa al amparo o bajo la protección de alguien.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "sarracina",
+   "d": "Pelea tumultuosa entre muchos, especialmente si hay heridos; también, destrozo o daño grande.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "sílfide",
+   "d": "Ninfa o espíritu elemental del aire; por extensión, mujer muy esbelta y grácil.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "soflama",
+   "d": "Discurso o arenga encendida con que se intenta enardecer a un auditorio; suele decirse con desprecio.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "sañudo",
+   "d": "Que actúa con furia rencorosa y con una crueldad insistente contra alguien.",
+   "lvl": 4,
+   "s": [
+    "sañuda"
+   ]
+  },
+  {
+   "w": "sicalíptico",
+   "d": "Pícaro y erótico; que alude a lo sexual con malicia o desenfado, como ciertos cuplés.",
+   "lvl": 4,
+   "s": [
+    "sicalíptica"
+   ]
+  },
+  {
+   "w": "sátrapa",
+   "d": "Gobernador de una provincia del antiguo Imperio persa; hoy, quien manda de forma despótica y vive con lujo.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "sotabanco",
+   "d": "Piso habitable construido por encima de la cornisa general de un edificio, a modo de ático o buhardilla.",
+   "lvl": 4,
+   "s": []
+  }
+ ],
+ "T": [
+  {
+   "w": "tesitura",
+   "d": "Situación o circunstancia en que alguien se encuentra; también, altura propia de cada voz o instrumento.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "trémulo",
+   "d": "Que se agita con movimientos leves y rápidos; se dice de la voz, de las manos o de una luz vacilante.",
+   "lvl": 3,
+   "s": [
+    "trémula",
+    "tembloroso",
+    "temblorosa"
+   ]
+  },
+  {
+   "w": "trifulca",
+   "d": "Riña o pelea desordenada y ruidosa entre varias personas.",
+   "lvl": 3,
+   "s": [
+    "trapatiesta"
+   ]
+  },
+  {
+   "w": "testaferro",
+   "d": "Persona que presta su nombre en un negocio, contrato o propiedad que en realidad pertenece a otra.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "tribulación",
+   "d": "Pena, aflicción o congoja que atormenta el ánimo; también, adversidad que la causa.",
+   "lvl": 3,
+   "s": []
+  },
+  {
+   "w": "tahúr",
+   "d": "Jugador habitual de naipes o de azar, sobre todo el que hace trampas.",
+   "lvl": 3,
+   "s": [
+    "tahúra"
+   ]
+  },
+  {
+   "w": "tejemaneje",
+   "d": "Enredo o manejo turbio para conseguir algo; también, actividad intensa y ajetreada.",
+   "lvl": 3,
+   "s": [
+    "trapicheo",
+    "trapisonda",
+    "trajín"
+   ]
+  },
+  {
+   "w": "tórrido",
+   "d": "Muy ardiente o caluroso; se dice de un clima, de un verano o de la zona central de la Tierra.",
+   "lvl": 3,
+   "s": [
+    "tórrida"
+   ]
+  },
+  {
+   "w": "taumaturgo",
+   "d": "Persona a la que se atribuye la capacidad de obrar prodigios o milagros.",
+   "lvl": 4,
+   "s": [
+    "taumaturga"
+   ]
+  },
+  {
+   "w": "trasunto",
+   "d": "Copia o reproducción que se saca de un original; también, imagen que imita fielmente algo.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "turbamulta",
+   "d": "Multitud confusa y desordenada de gente; se dice con desprecio.",
+   "lvl": 4,
+   "s": [
+    "turba",
+    "tropel"
+   ]
+  },
+  {
+   "w": "turiferario",
+   "d": "Persona que lleva el incensario en las ceremonias religiosas; en sentido figurado, adulador servil.",
+   "lvl": 4,
+   "s": [
+    "turiferaria"
+   ]
+  },
+  {
+   "w": "tornadizo",
+   "d": "Que cambia con facilidad de opinión, de creencia o de partido.",
+   "lvl": 4,
+   "s": [
+    "tornadiza"
+   ]
+  },
+  {
+   "w": "transido",
+   "d": "Consumido o angustiado por un dolor, un miedo o una necesidad extrema, como el hambre o el frío.",
+   "lvl": 4,
+   "s": [
+    "transida"
+   ]
+  },
+  {
+   "w": "trampantojo",
+   "d": "Ilusión óptica o engaño con que se hace ver algo distinto de lo que es, como una pintura que simula relieve.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "trasgo",
+   "d": "Duende travieso que, según la tradición popular, alborota las casas; también, niño muy enredador.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "triscar",
+   "d": "Retozar o dar saltos alegres, como hacen los corderos y los cabritos.",
+   "lvl": 4,
+   "s": []
+  },
+  {
+   "w": "tarambana",
+   "d": "Persona alocada, de poco juicio y escasa formalidad, que actúa sin pensar.",
+   "lvl": 4,
+   "s": []
+  }
+ ]
+}

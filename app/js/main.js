@@ -1,7 +1,7 @@
 // Arranque, cabecera con marcador, menú de inicio, ajustes y navegación.
-import { h, mount, modal, confirmModal, toast } from './ui.js';
+import { h, mount, modal, confirmModal, toast, fmtTime } from './ui.js';
 import {
-  state, save, playerName, setPlayerName, addPoint, resetScores, onScoreChange,
+  state, save, playerName, setPlayerName, addPoint, addSeconds, resetScores, onScoreChange,
   STEPS, startMatch, endMatch, DEFAULTS,
 } from './store.js';
 import { loadCatalog, importZip, clearLocal, localCount } from './songs.js';
@@ -9,19 +9,21 @@ import { unlockAudio } from './sfx.js';
 import canciones from './canciones.js';
 import pistas from './pistas.js';
 import memoria from './memoria.js';
-import rosco from './rosco.js';
+import rosco, { modeOf } from './rosco.js';
+import repaso from './repaso.js';
 
 import { go } from './nav.js';
 
 const app = document.getElementById('app');
 const top = document.getElementById('top');
-const routes = { home, ajustes, canciones, pistas, memoria, rosco };
+const routes = { home, ajustes, canciones, pistas, memoria, rosco, repaso };
 let cleanup = null;
 
 // ---------------- Cabecera ----------------
 function drawTop() {
   const chip = (p) => h('button', { class: `chip j${p + 1}`, onclick: scoreModal, 'aria-label': `Marcador ${playerName(p)}` },
-    h('span', { class: 'n' }, playerName(p)), h('span', { class: 's' }, state.scores[p]));
+    h('span', { class: 'n' }, playerName(p)),
+    h('span', { class: 's' }, state.scores[p], state.extra[p] ? h('small', null, ` +${state.extra[p]}s`) : null));
   mount(top,
     h('button', { class: 'icon-btn', onclick: () => go('home'), 'aria-label': 'Inicio' }, '⌂'),
     h('div', { class: 'score-chips' }, chip(0), chip(1)),
@@ -30,13 +32,22 @@ function drawTop() {
 onScoreChange(drawTop);
 
 function scoreModal() {
-  const row = (p) => h('div', { class: 'row' },
-    h('div', { class: 'grow', style: { fontWeight: 800, color: `var(--j${p + 1})` } }, playerName(p)),
-    h('button', { class: 'btn small', onclick: () => { addPoint(p, -1); refresh(); } }, '−'),
-    h('b', { style: { fontSize: '26px', minWidth: '40px', textAlign: 'center' }, id: `sc${p}` }, state.scores[p]),
-    h('button', { class: 'btn small', onclick: () => { addPoint(p, 1); refresh(); } }, '+'));
-  const body = h('div', { style: { display: 'grid', gap: '10px' } }, row(0), row(1));
-  function refresh() { [0, 1].forEach((p) => { const el = body.querySelector(`#sc${p}`); if (el) el.textContent = state.scores[p]; }); }
+  const line = (p, label, id, value, add) => h('div', { class: 'row' },
+    h('div', { class: 'grow sub' }, label),
+    h('button', { class: 'btn small', onclick: () => { add(-1); refresh(); } }, '−'),
+    h('b', { style: { fontSize: '24px', minWidth: '44px', textAlign: 'center' }, id }, value),
+    h('button', { class: 'btn small', onclick: () => { add(1); refresh(); } }, '+'));
+  const block = (p) => h('div', { style: { display: 'grid', gap: '6px' } },
+    h('div', { style: { fontWeight: 800, color: `var(--j${p + 1})` } }, playerName(p)),
+    line(p, `Puntos (×${state.settings.bonusPerPoint} s)`, `sc${p}`, state.scores[p], (n) => addPoint(p, n)),
+    line(p, 'Segundos de memoria', `ex${p}`, state.extra[p], (n) => addSeconds(p, n)));
+  const body = h('div', { style: { display: 'grid', gap: '14px' } }, block(0), block(1));
+  function refresh() {
+    [0, 1].forEach((p) => {
+      body.querySelector(`#sc${p}`).textContent = state.scores[p];
+      body.querySelector(`#ex${p}`).textContent = state.extra[p];
+    });
+  }
   modal({ title: 'Ajustar marcador', body, buttons: [{ label: 'Listo', cls: 'primary' }] });
 }
 
@@ -57,24 +68,28 @@ function miniRosco() {
 
 function home(root) {
   const m = state.match;
+  const S = state.settings;
   const items = [
-    ['1', 'canciones', 'La canción', '4 canciones · adivina título o artista'],
-    ['2', 'pistas', 'Dos pistas', '12 palabras · 90 s · 3 rondas'],
-    ['3', 'memoria', 'Memoria', '9 tarjetas · 90 s'],
-    ['4', 'rosco', 'El rosco', 'De la A a la Z · 10 fáciles, 12 normales, 3 difíciles'],
+    ['1', 'canciones', 'La canción', `${S.songsPerRound} canciones · adivina título o artista`],
+    ['2', 'pistas', 'Dos pistas', `12 palabras · ${S.pistasSeconds} s · ${S.pistasRounds} rondas`],
+    ['3', 'memoria', 'Memoria', `9 tarjetas · ${S.memoriaSeconds} s · un turno cada uno`],
+    ['4', 'rosco', 'El rosco', `De la A a la Z · ${fmtTime(S.roscoSoloSeconds)} cada uno · ${modeOf(S).name}`],
   ];
   mount(root, h('section', { class: 'screen' },
     h('div', { class: 'hero' }, miniRosco(), h('div', { class: 'logo' }, 'Cruza', h('span', null, 'Letras'))),
     installButton(),
     h('div', { class: 'big-score' },
-      [0, 1].map((p) => h('div', { class: `j${p + 1}` }, h('div', { class: 'who' }, playerName(p)), h('div', { class: 'pts' }, state.scores[p])))),
+      [0, 1].map((p) => h('div', { class: `j${p + 1}` },
+        h('div', { class: 'who' }, playerName(p)),
+        h('div', { class: 'pts' }, state.scores[p]),
+        h('div', { class: 'sub' }, `puntos${state.extra[p] ? ` · +${state.extra[p]} s memoria` : ''}`)))),
     m && h('button', { class: 'btn green big block', onclick: () => go(STEPS[m.step].key) },
       `▶ Continuar partida (${m.step + 1}/4: ${STEPS[m.step].name})`),
     h('button', {
       class: `btn ${m ? 'ghost' : 'primary big'} block`,
       onclick: async () => {
         unlockAudio();
-        if ((state.scores[0] || state.scores[1] || m) && !(await confirmModal('Nueva partida', 'Se pondrá el marcador a 0.', 'Empezar', 'Cancelar', 'green'))) return;
+        if ((state.scores[0] || state.scores[1] || state.extra[0] || state.extra[1] || m) && !(await confirmModal('Nueva partida', 'Se pondrá el marcador a 0.', 'Empezar', 'Cancelar', 'green'))) return;
         startMatch();
         go('canciones');
       },
@@ -84,6 +99,12 @@ function home(root) {
       class: 'menu-item',
       onclick: () => { unlockAudio(); go(key); },
     }, h('div', { class: 'num' }, n), h('div', null, h('div', { class: 't' }, t), h('div', { class: 'd' }, d))))),
+    h('button', { class: 'menu-item', onclick: () => go('repaso') },
+      h('div', { class: 'num' }, '📚'),
+      h('div', null, h('div', { class: 't' }, 'Palabras para repasar'),
+        h('div', { class: 'd' }, state.repaso.length
+          ? `${state.repaso.length} ${state.repaso.length === 1 ? 'palabra' : 'palabras'} del rosco · exportar a JSON`
+          : 'Las del rosco que se fallan · exportar a JSON'))),
   ));
 }
 
@@ -166,15 +187,17 @@ function ajustes(root) {
         h('input', { class: 'input', value: state.players[p], maxlength: 14, oninput: (e) => setPlayerName(p, e.target.value) })))),
     h('div', { class: 'card', style: { display: 'grid', gap: '12px' } },
       h('h3', null, 'El rosco'),
-      num('Segundos por jugador', 'roscoSeconds', 30, 900, 10, 's'),
-      num('Segundos extra por cada punto de las pruebas', 'bonusPerPoint', 0, 60, 1, 's'),
+      num('Rosco suelto (desde el inicio): segundos por jugador', 'roscoSoloSeconds', 30, 900, 10, 's'),
+      num('Partida completa: segundos base por jugador', 'roscoSeconds', 30, 900, 10, 's'),
+      num('Partida completa: segundos extra por cada punto', 'bonusPerPoint', 0, 60, 1, 's'),
       h('h3', null, 'Pruebas'),
-      num('Canciones por prueba', 'songsPerRound', 1, 10),
+      num('Canciones por prueba (máx. 9)', 'songsPerRound', 1, 9),
       num('Cuenta atrás antes de cada canción', 'countdown', 0, 5, 1, 's'),
       num('Dos pistas: segundos', 'pistasSeconds', 20, 300, 5, 's'),
       num('Dos pistas: rondas', 'pistasRounds', 1, 10),
       num('Memoria: segundos para resolver', 'memoriaSeconds', 20, 300, 5, 's'),
-      num('Memoria: segundos viendo las tarjetas', 'memoriaReveal', 3, 30, 1, 's')),
+      num('Memoria: segundos viendo las tarjetas', 'memoriaReveal', 3, 30, 1, 's'),
+      num('Memoria: segundos de premio por acertar las 9', 'memoriaFullBonus', 9, 60, 1, 's')),
     h('div', { class: 'card', style: { display: 'grid', gap: '10px' } },
       h('h3', null, 'Canciones'),
       songStatus, progress, importBtn, clearBtn, fileInput),

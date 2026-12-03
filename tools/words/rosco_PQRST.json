@@ -76,7 +76,9 @@
    "w": "piscina",
    "d": "Estanque artificial lleno de agua para nadar y bañarse, a veces con trampolín.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "pileta"
+   ]
   },
   {
    "w": "pendiente",
@@ -116,7 +118,11 @@
    "w": "palomitas",
    "d": "Granos de maíz que revientan al calentarse y se comen en el cine.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "palomitas de maíz",
+    "pochoclo",
+    "pororó"
+   ]
   },
   {
    "w": "paracaídas",
@@ -128,7 +134,9 @@
    "w": "payaso",
    "d": "Artista de circo con nariz roja y zapatones que hace reír al público.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "payasa"
+   ]
   },
   {
    "w": "pergamino",
@@ -140,7 +148,9 @@
    "w": "péndulo",
    "d": "Peso colgado de un hilo o una varilla que oscila de un lado a otro, como en algunos relojes.",
    "lvl": 2,
-   "s": []
+   "s": [
+    "péndola"
+   ]
   },
   {
    "w": "pelícano",
@@ -236,7 +246,9 @@
    "w": "presbicia",
    "d": "Vista cansada: defecto que aparece con la edad y dificulta leer de cerca.",
    "lvl": 2,
-   "s": []
+   "s": [
+    "presbiopía"
+   ]
   },
   {
    "w": "puercoespín",
@@ -272,7 +284,9 @@
    "w": "parsimonia",
    "d": "Lentitud y calma excesivas a la hora de hacer las cosas.",
    "lvl": 3,
-   "s": []
+   "s": [
+    "pachorra"
+   ]
   },
   {
    "w": "prolijo",
@@ -336,7 +350,8 @@
    "lvl": 1,
    "s": [
     "quejicoso",
-    "quejumbroso"
+    "quejumbroso",
+    "quejón"
    ]
   },
   {
@@ -446,7 +461,7 @@
    "d": "Que se molesta o pone pegas por cualquier pequeñez.",
    "lvl": 2,
    "s": [
-    "tiquismiquis"
+    "quisquillosa"
    ]
   },
   {
@@ -459,7 +474,9 @@
    "w": "querubín",
    "d": "Ángel representado como un niño de mejillas sonrosadas y pequeñas alas.",
    "lvl": 2,
-   "s": []
+   "s": [
+    "querube"
+   ]
   },
   {
    "w": "quinteto",
@@ -565,9 +582,7 @@
    "w": "quiromancia",
    "d": "Supuesto arte de adivinar el futuro leyendo las líneas de la mano.",
    "lvl": 3,
-   "s": [
-    "quiromancía"
-   ]
+   "s": []
   },
   {
    "w": "soliloquio",
@@ -585,7 +600,9 @@
    "w": "alambique",
    "d": "Aparato que se usa para destilar licores como el orujo.",
    "lvl": 3,
-   "s": []
+   "s": [
+    "alquitara"
+   ]
   },
   {
    "w": "inquina",
@@ -615,10 +632,10 @@
   },
   {
    "w": "relámpago",
-   "d": "Destello de luz que ilumina el cielo durante una tormenta, justo antes del trueno.",
+   "d": "Resplandor brevísimo que ilumina las nubes durante una tormenta, justo antes de oírse el trueno.",
    "lvl": 1,
    "s": [
-    "rayo"
+    "refucilo"
    ]
   },
   {
@@ -659,13 +676,13 @@
   },
   {
    "w": "rebanada",
-   "d": "Porción delgada que se corta a lo ancho de una barra de pan.",
+   "d": "Porción delgada y ancha que se corta del pan, por ejemplo del de molde, para tostarla o untarla.",
    "lvl": 1,
    "s": []
   },
   {
    "w": "radiografía",
-   "d": "Imagen del interior del cuerpo que permite al médico comprobar si hay un hueso roto.",
+   "d": "Imagen del interior del cuerpo hecha con rayos X, que sirve, por ejemplo, para ver si hay un hueso roto.",
    "lvl": 1,
    "s": []
   },
@@ -679,14 +696,17 @@
    "w": "rastrillo",
    "d": "Herramienta de jardín con púas para recoger las hojas secas.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "rastro"
+   ]
   },
   {
    "w": "resfriado",
    "d": "Catarro leve con mocos, estornudos y algo de malestar.",
    "lvl": 1,
    "s": [
-    "resfrío"
+    "resfrío",
+    "romadizo"
    ]
   },
   {
@@ -777,7 +797,7 @@
   },
   {
    "w": "rótula",
-   "d": "Hueso pequeño y plano situado en la parte delantera de la articulación de la pierna.",
+   "d": "Hueso pequeño y plano que protege por delante la articulación entre el muslo y la pierna.",
    "lvl": 2,
    "s": []
   },
@@ -809,13 +829,17 @@
    "w": "regaliz",
    "d": "Raíz dulce que se chupa; también, golosina en tiras negras o rojas.",
    "lvl": 2,
-   "s": []
+   "s": [
+    "regalicia"
+   ]
   },
   {
    "w": "ráfaga",
    "d": "Golpe de viento fuerte y breve; también, serie rápida de disparos.",
    "lvl": 2,
-   "s": []
+   "s": [
+    "racha"
+   ]
   },
   {
    "w": "rapaz",
@@ -858,7 +882,8 @@
    "d": "Que muestra reservas o desconfianza ante algo y se resiste a aceptarlo.",
    "lvl": 3,
    "s": [
-    "reacio"
+    "reacio",
+    "renuente"
    ]
   },
   {
@@ -877,7 +902,9 @@
    "w": "rubicundo",
    "d": "De cara rojiza y aspecto saludable.",
    "lvl": 3,
-   "s": []
+   "s": [
+    "rubicunda"
+   ]
   },
   {
    "w": "recalcitrante",
@@ -942,7 +969,9 @@
    "w": "submarino",
    "d": "Embarcación capaz de navegar sumergida bajo el agua.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "sumergible"
+   ]
   },
   {
    "w": "sello",
@@ -966,7 +995,9 @@
    "w": "serpiente",
    "d": "Reptil sin patas, de cuerpo alargado, que en algunos casos es venenoso.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "sierpe"
+   ]
   },
   {
    "w": "sudadera",
@@ -978,7 +1009,9 @@
    "w": "secador",
    "d": "Aparato eléctrico que echa aire caliente para el pelo mojado.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "secador de pelo"
+   ]
   },
   {
    "w": "sirena",
@@ -1014,7 +1047,7 @@
   },
   {
    "w": "sábana",
-   "d": "Pieza de tela que se pone sobre el colchón de la cama.",
+   "d": "Cada una de las dos piezas de tela entre las que nos metemos al acostarnos en la cama.",
    "lvl": 1,
    "s": []
   },
@@ -1065,7 +1098,9 @@
    "d": "Persona que camina o habla mientras está dormida.",
    "lvl": 2,
    "s": [
-    "sonámbula"
+    "sonámbula",
+    "somnámbulo",
+    "somnámbula"
    ]
   },
   {
@@ -1078,7 +1113,9 @@
    "w": "sauce",
    "d": "Árbol de ramas colgantes que crece junto a los ríos; una variedad se llama llorón.",
    "lvl": 2,
-   "s": []
+   "s": [
+    "sauce llorón"
+   ]
   },
   {
    "w": "sinónimo",
@@ -1151,15 +1188,19 @@
   },
   {
    "w": "soslayar",
-   "d": "Esquivar o eludir una dificultad o un asunto incómodo.",
+   "d": "Esquivar un asunto o una pregunta incómoda dejándolos de lado, sin llegar a afrontarlos.",
    "lvl": 3,
-   "s": []
+   "s": [
+    "sortear"
+   ]
   },
   {
    "w": "sempiterno",
    "d": "Que no tiene fin; que ha durado y durará por los siglos de los siglos.",
    "lvl": 3,
-   "s": []
+   "s": [
+    "sempiterna"
+   ]
   },
   {
    "w": "sibarita",
@@ -1171,13 +1212,17 @@
    "w": "subrepticio",
    "d": "Que se hace o se consigue a escondidas y de manera ilícita.",
    "lvl": 3,
-   "s": []
+   "s": [
+    "subrepticia"
+   ]
   },
   {
    "w": "socarrón",
    "d": "Que se burla con disimulo, con ironía y picardía.",
    "lvl": 3,
-   "s": []
+   "s": [
+    "socarrona"
+   ]
   },
   {
    "w": "superfluo",
@@ -1221,7 +1266,10 @@
    "w": "tortilla",
    "d": "Plato de huevo batido y cuajado, muy popular con patatas y cebolla.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "tortilla de patatas",
+    "tortilla española"
+   ]
   },
   {
    "w": "termómetro",
@@ -1233,7 +1281,9 @@
    "w": "tenedor",
    "d": "Cubierto con púas que se usa para pinchar la comida.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "trinche"
+   ]
   },
   {
    "w": "tostadora",
@@ -1283,7 +1333,11 @@
    "w": "tendedero",
    "d": "Lugar o armazón donde se cuelga la ropa mojada para que se seque.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "tendal",
+    "tendedor",
+    "tendalera"
+   ]
   },
   {
    "w": "trineo",
@@ -1355,7 +1409,9 @@
    "w": "termita",
    "d": "Insecto que vive en colonias y devora la madera de muebles y casas.",
    "lvl": 2,
-   "s": []
+   "s": [
+    "termes"
+   ]
   },
   {
    "w": "tenazas",
@@ -1375,15 +1431,15 @@
    "w": "tejón",
    "d": "Mamífero nocturno de patas cortas y cara con franjas blancas y negras.",
    "lvl": 2,
-   "s": []
+   "s": [
+    "tasugo"
+   ]
   },
   {
    "w": "tornado",
    "d": "Columna de aire que gira violentamente en forma de embudo arrasándolo todo.",
    "lvl": 2,
-   "s": [
-    "torbellino"
-   ]
+   "s": []
   },
   {
    "w": "tragaluz",
@@ -1440,7 +1496,8 @@
    "d": "Persona que habla entrecortadamente, repitiendo sonidos sin querer.",
    "lvl": 2,
    "s": [
-    "tartamuda"
+    "tartamuda",
+    "tartaja"
    ]
   },
   {
@@ -1473,7 +1530,9 @@
    "w": "tergiversar",
    "d": "Dar una interpretación falsa a unas palabras o a unos hechos.",
    "lvl": 3,
-   "s": []
+   "s": [
+    "torcer"
+   ]
   },
   {
    "w": "trashumancia",
@@ -1485,13 +1544,17 @@
    "w": "truculento",
    "d": "Que exagera la crueldad o el dramatismo hasta causar horror.",
    "lvl": 3,
-   "s": []
+   "s": [
+    "truculenta"
+   ]
   },
   {
    "w": "tácito",
    "d": "Que no se dice expresamente pero se sobreentiende.",
    "lvl": 3,
-   "s": []
+   "s": [
+    "tácita"
+   ]
   },
   {
    "w": "taimado",

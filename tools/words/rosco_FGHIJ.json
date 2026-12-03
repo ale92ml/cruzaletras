@@ -4,7 +4,9 @@
    "w": "farola",
    "d": "Poste alto con una lámpara que ilumina la calle por la noche.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "farol"
+   ]
   },
   {
    "w": "fresa",
@@ -30,7 +32,9 @@
    "w": "fregona",
    "d": "Utensilio con palo largo y tiras absorbentes que se moja en el cubo para limpiar el suelo.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "friegasuelos"
+   ]
   },
   {
    "w": "frigorífico",
@@ -76,9 +80,7 @@
    "w": "fútbol",
    "d": "Deporte de once jugadores por equipo en el que se marca gol metiendo el balón con el pie.",
    "lvl": 1,
-   "s": [
-    "futbol"
-   ]
+   "s": []
   },
   {
    "w": "fotografía",
@@ -92,7 +94,9 @@
    "w": "flauta",
    "d": "Instrumento musical de viento con forma de tubo y agujeros, como el que se aprende a tocar en el colegio.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "flauta dulce"
+   ]
   },
   {
    "w": "ferretería",
@@ -104,7 +108,9 @@
    "w": "flan",
    "d": "Postre de huevo y leche cuajado en un molde y cubierto de caramelo.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "flan de huevo"
+   ]
   },
   {
    "w": "fontanero",
@@ -118,7 +124,9 @@
    "w": "fábrica",
    "d": "Edificio con máquinas y obreros donde se elaboran productos en serie.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "factoría"
+   ]
   },
   {
    "w": "frontera",
@@ -130,13 +138,17 @@
    "w": "furgoneta",
    "d": "Vehículo más grande que un turismo, con espacio de carga detrás, usado para repartir mercancías.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "furgón"
+   ]
   },
   {
    "w": "fogón",
    "d": "Cada uno de los quemadores de la cocina sobre los que se ponen las ollas para guisar.",
    "lvl": 2,
-   "s": []
+   "s": [
+    "fuego"
+   ]
   },
   {
    "w": "frambuesa",
@@ -154,7 +166,10 @@
    "w": "fachada",
    "d": "Parte exterior y delantera de un edificio, la que da a la calle.",
    "lvl": 2,
-   "s": []
+   "s": [
+    "frontis",
+    "frontispicio"
+   ]
   },
   {
    "w": "fiambrera",
@@ -166,7 +181,9 @@
    "w": "flequillo",
    "d": "Mechón de pelo cortado que cae sobre la frente.",
    "lvl": 2,
-   "s": []
+   "s": [
+    "fleco"
+   ]
   },
   {
    "w": "fango",
@@ -180,7 +197,9 @@
    "lvl": 2,
    "s": [
     "fecundo",
-    "feraz"
+    "feraz",
+    "fecunda",
+    "fructífero"
    ]
   },
   {
@@ -202,7 +221,9 @@
    "s": [
     "forastera",
     "foráneo",
-    "foránea"
+    "foránea",
+    "fuereño",
+    "fuereña"
    ]
   },
   {
@@ -257,7 +278,9 @@
    "w": "fruncir",
    "d": "Arrugar la frente y juntar las cejas en señal de enfado o preocupación.",
    "lvl": 2,
-   "s": []
+   "s": [
+    "fruncir el ceño"
+   ]
   },
   {
    "w": "falaz",
@@ -269,7 +292,10 @@
    "w": "fehaciente",
    "d": "Dicho de una prueba o un documento, que demuestra algo de manera clara e indiscutible.",
    "lvl": 3,
-   "s": []
+   "s": [
+    "fidedigno",
+    "fidedigna"
+   ]
   },
   {
    "w": "filántropo",
@@ -283,7 +309,9 @@
    "w": "fútil",
    "d": "De muy poca importancia o valor, que no merece la pena tomarse en serio.",
    "lvl": 3,
-   "s": []
+   "s": [
+    "frívolo"
+   ]
   },
   {
    "w": "frugal",
@@ -301,13 +329,18 @@
    "w": "funambulista",
    "d": "Artista de circo que camina haciendo equilibrios sobre una cuerda floja.",
    "lvl": 3,
-   "s": []
+   "s": [
+    "funámbulo",
+    "funámbula"
+   ]
   },
   {
    "w": "flemático",
    "d": "Dicho de una persona, que mantiene una calma imperturbable incluso en situaciones tensas, como el típico inglés.",
    "lvl": 3,
-   "s": []
+   "s": [
+    "flemática"
+   ]
   }
  ],
  "G": [
@@ -327,13 +360,18 @@
    "w": "gaviota",
    "d": "Ave marina blanca y gris que chilla en los puertos y las playas.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "gavina"
+   ]
   },
   {
    "w": "guitarra",
    "d": "Instrumento de seis cuerdas con caja de madera, imprescindible en el flamenco.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "guitarra española",
+    "guitarra flamenca"
+   ]
   },
   {
    "w": "globo",
@@ -431,7 +469,9 @@
    "w": "guardería",
    "d": "Centro donde cuidan a los niños pequeños mientras sus padres trabajan.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "guardería infantil"
+   ]
   },
   {
    "w": "granizo",
@@ -569,13 +609,18 @@
    "w": "gregario",
    "d": "Dicho de una persona o un animal, que tiende a vivir en grupo y a seguir a los demás sin criterio propio.",
    "lvl": 3,
-   "s": []
+   "s": [
+    "gregaria"
+   ]
   },
   {
    "w": "grandilocuente",
    "d": "Que habla o escribe con un estilo exageradamente solemne y pomposo.",
    "lvl": 3,
-   "s": []
+   "s": [
+    "grandílocuo",
+    "grandílocua"
+   ]
   },
   {
    "w": "genuflexión",
@@ -677,7 +722,9 @@
    "w": "hada",
    "d": "Ser fantástico con forma de mujer, alas y varita mágica, como la madrina de Cenicienta.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "hada madrina"
+   ]
   },
   {
    "w": "herradura",
@@ -707,7 +754,9 @@
    "w": "huella",
    "d": "Marca que deja el pie o el dedo al apoyarse sobre una superficie.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "huella dactilar"
+   ]
   },
   {
    "w": "hipo",
@@ -887,14 +936,18 @@
    "w": "histriónico",
    "d": "Dicho de una persona, exagerada y teatral en sus gestos y emociones.",
    "lvl": 3,
-   "s": []
+   "s": [
+    "histriónica"
+   ]
   },
   {
    "w": "hosco",
    "d": "Dicho de una persona, áspera, poco sociable y de trato desagradable.",
    "lvl": 3,
    "s": [
-    "huraño"
+    "huraño",
+    "hosca",
+    "huraña"
    ]
   },
   {
@@ -907,7 +960,11 @@
    "w": "homónimo",
    "d": "Dicho de una palabra, que se escribe o suena igual que otra pero tiene distinto significado.",
    "lvl": 3,
-   "s": []
+   "s": [
+    "homónima",
+    "homófono",
+    "homógrafo"
+   ]
   }
  ],
  "I": [
@@ -921,7 +978,9 @@
    "w": "isla",
    "d": "Porción de tierra rodeada de agua por todas partes.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "ínsula"
+   ]
   },
   {
    "w": "invierno",
@@ -1015,7 +1074,9 @@
    "w": "izquierda",
    "d": "Lado del cuerpo en el que está el corazón.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "izquierdo"
+   ]
   },
   {
    "w": "índice",
@@ -1033,7 +1094,9 @@
    "w": "invernadero",
    "d": "Construcción de plástico o cristal donde se cultivan plantas protegidas del frío.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "invernáculo"
+   ]
   },
   {
    "w": "imán",
@@ -1121,7 +1184,9 @@
    "lvl": 2,
    "s": [
     "ingenua",
-    "inocente"
+    "inocente",
+    "incauto",
+    "incauta"
    ]
   },
   {
@@ -1155,7 +1220,8 @@
    "s": [
     "ilesa",
     "indemne",
-    "incólume"
+    "incólume",
+    "intacto"
    ]
   },
   {
@@ -1171,7 +1237,8 @@
    "d": "Que no hace daño ni causa ningún perjuicio.",
    "lvl": 3,
    "s": [
-    "inofensivo"
+    "inofensivo",
+    "inocente"
    ]
   },
   {
@@ -1180,7 +1247,9 @@
    "lvl": 3,
    "s": [
     "indescriptible",
-    "indecible"
+    "indecible",
+    "inenarrable",
+    "inexpresable"
    ]
   },
   {
@@ -1189,7 +1258,10 @@
    "lvl": 3,
    "s": [
     "impertérrito",
-    "imperturbable"
+    "imperturbable",
+    "impasible",
+    "intrépido",
+    "inmutable"
    ]
   },
   {
@@ -1197,7 +1269,8 @@
    "d": "Muy adecuado y conveniente para una función o un fin.",
    "lvl": 3,
    "s": [
-    "ideal"
+    "ideal",
+    "indicado"
    ]
   },
   {
@@ -1206,12 +1279,15 @@
    "lvl": 3,
    "s": [
     "implacable",
-    "inevitable"
+    "inevitable",
+    "inflexible",
+    "ineluctable",
+    "imparable"
    ]
   },
   {
    "w": "idiosincrasia",
-   "d": "Rasgos y carácter propios que distinguen a una persona o a un pueblo.",
+   "d": "Temperamento y forma de ser peculiares de una persona o de un pueblo, que lo distinguen de los demás.",
    "lvl": 3,
    "s": []
   },
@@ -1220,14 +1296,18 @@
    "d": "Que se enfada con mucha facilidad.",
    "lvl": 3,
    "s": [
-    "iracundo"
+    "iracundo",
+    "irritable"
    ]
   },
   {
    "w": "inhóspito",
    "d": "Dicho de un lugar, desagradable y peligroso, poco apto para vivir.",
    "lvl": 3,
-   "s": []
+   "s": [
+    "inhabitable",
+    "inhospitalario"
+   ]
   }
  ],
  "J": [
@@ -1247,7 +1327,9 @@
    "w": "jamón",
    "d": "Pata trasera del cerdo, curada, que se corta en lonchas finas.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "jamón serrano"
+   ]
   },
   {
    "w": "jardín",
@@ -1259,7 +1341,9 @@
    "w": "jarra",
    "d": "Recipiente con asa y pico para servir agua o cerveza en la mesa.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "jarro"
+   ]
   },
   {
    "w": "jaula",
@@ -1271,11 +1355,13 @@
    "w": "joya",
    "d": "Adorno de oro, plata o piedras preciosas, como un anillo o un collar.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "joyas"
+   ]
   },
   {
    "w": "juguete",
-   "d": "Objeto con el que se divierten los niños.",
+   "d": "Objeto con el que se entretienen los niños, como una muñeca, una pelota o un cochecito.",
    "lvl": 1,
    "s": []
   },
@@ -1297,7 +1383,9 @@
    "w": "judía",
    "d": "Legumbre verde y alargada que se come con su vaina, hervida o salteada.",
    "lvl": 1,
-   "s": []
+   "s": [
+    "judía verde"
+   ]
   },
   {
    "w": "jabalí",
@@ -1381,7 +1469,9 @@
    "w": "jerga",
    "d": "Lenguaje especial que usan entre sí los miembros de un grupo o una profesión.",
    "lvl": 2,
-   "s": []
+   "s": [
+    "jerigonza"
+   ]
   },
   {
    "w": "jeroglífico",
@@ -1407,7 +1497,10 @@
    "w": "juglar",
    "d": "Artista ambulante de la Edad Media que recitaba poemas y cantaba por las plazas.",
    "lvl": 2,
-   "s": []
+   "s": [
+    "juglaresa",
+    "juglara"
+   ]
   },
   {
    "w": "jurado",
@@ -1421,7 +1514,8 @@
    "lvl": 2,
    "s": [
     "juerga",
-    "jarana"
+    "jarana",
+    "jaleo"
    ]
   },
   {
@@ -1470,19 +1564,25 @@
    "w": "jaque",
    "d": "Aviso en el ajedrez de que el rey está amenazado.",
    "lvl": 2,
-   "s": []
+   "s": [
+    "jaque al rey"
+   ]
   },
   {
    "w": "juramento",
    "d": "Promesa solemne que se hace poniendo a Dios o algo sagrado por testigo.",
    "lvl": 2,
-   "s": []
+   "s": [
+    "jura"
+   ]
   },
   {
    "w": "jugoso",
    "d": "Dicho de una fruta o un filete, que suelta mucho zumo o líquido.",
    "lvl": 2,
-   "s": []
+   "s": [
+    "jugosa"
+   ]
   },
   {
    "w": "jactancia",
@@ -1494,7 +1594,9 @@
    "w": "jovial",
    "d": "Dicho de una persona, alegre, animada y de carácter abierto y cordial.",
    "lvl": 3,
-   "s": []
+   "s": [
+    "jocundo"
+   ]
   },
   {
    "w": "jocoso",
@@ -1512,13 +1614,17 @@
    "w": "jirón",
    "d": "Trozo desgarrado de una tela o de una prenda.",
    "lvl": 3,
-   "s": []
+   "s": [
+    "jirones"
+   ]
   },
   {
    "w": "jamelgo",
    "d": "Caballo flaco, viejo y desgarbado, de aspecto lamentable, como Rocinante.",
    "lvl": 3,
-   "s": []
+   "s": [
+    "jaco"
+   ]
   },
   {
    "w": "jurisprudencia",
