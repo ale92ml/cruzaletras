@@ -225,6 +225,7 @@ function render() {
   if (cleanup) { try { cleanup(); } catch { /* */ } cleanup = null; }
   document.getElementById('overlay-root').replaceChildren();
   const name = (location.hash || '#home').slice(1);
+  if (updateReady && name === 'home') { location.reload(); return; }
   const fn = routes[name] || home;
   drawTop();
   window.scrollTo(0, 0);
@@ -252,7 +253,18 @@ export function installButton() {
     },
   }, '⬇ Instalar la app en el móvil');
 }
+// Versión nueva publicada: se aplica sola (recargando) al abrir la app o al volver al inicio,
+// nunca en mitad de una prueba.
+let updateReady = false;
+const loadedAt = Date.now();
 if ('serviceWorker' in navigator && location.protocol === 'https:') {
+  const hadController = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!hadController) return; // primera instalación: no hace falta recargar
+    const atHome = (location.hash || '#home') === '#home';
+    if (atHome || Date.now() - loadedAt < 8000) location.reload();
+    else { updateReady = true; toast('Hay una versión nueva: se pondrá al volver al inicio', { ms: 3500 }); }
+  });
   navigator.serviceWorker.register('sw.js').catch(() => { /* sin modo offline */ });
 }
 
